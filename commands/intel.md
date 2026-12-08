@@ -4,6 +4,7 @@ description: "On-demand intelligence fetch for a target — CVEs, disclosed repo
 ---
 
 # /intel
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 Fetch actionable intelligence for a target.
 

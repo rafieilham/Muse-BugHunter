@@ -1,4 +1,5 @@
 # hunt-dom — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Patterns and verifiable public examples behind `hunt-dom`. Operator-grade reference, not a complete enumeration. Targets genericized; report URLs cited. Distilled from disclosed HackerOne reports. Focus: client-side DOM sinks — the delta from server-reflected XSS (`hunt-xss`).
 

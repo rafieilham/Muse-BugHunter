@@ -1,4 +1,5 @@
 # hunt-business-logic — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Patterns and verifiable public examples behind `hunt-business-logic`. Operator-grade reference, not a complete enumeration. Cited examples here are widely-discussed industry classes, OWASP top-10 entries, and named incidents any reader can search and verify; uncited patterns are general operator knowledge from public e-commerce / SaaS disclosures, finance / fintech security postmortems, and conference talks.
 

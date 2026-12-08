@@ -6,6 +6,7 @@ report_count: 0
 ---
 
 # HUNT-NEXTJS — Next.js / SSR Framework Vulnerabilities
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 

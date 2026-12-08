@@ -1,4 +1,5 @@
 # Verification — OWASP Juice Shop walkthrough
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Reproducible end-to-end verification of the Muse-BugHunter stack against a real (deliberately vulnerable) target. Every command below is copy-pasteable. Every result is the actual HTTP response from a live Juice Shop instance — pass or fail.
 >

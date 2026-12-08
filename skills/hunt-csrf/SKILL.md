@@ -4,6 +4,7 @@ description: Hunting skill for csrf vulnerabilities. Built from 18 cited public 
 sources: github, hackerone_public, bugcrowd_public, github_security_advisories
 report_count: 18
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Shortcut: a raw HTTP client beats a real cross-origin page for header-check CSRF
 
@@ -84,6 +85,7 @@ CSRF becomes high-value when it touches **state-changing actions with account-le
 ### Response Header Signals
 ```
 # Missing or weak SameSite cookie attributes
+
 Set-Cookie: session=abc123; HttpOnly        # no SameSite = vulnerable
 Set-Cookie: session=abc123; SameSite=None   # explicitly allows cross-site
 

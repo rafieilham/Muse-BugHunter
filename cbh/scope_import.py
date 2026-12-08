@@ -784,7 +784,7 @@ def find_program(platform, data, handle):
 def _cache_dir():
     base = os.environ.get("CBH_CACHE_DIR") or os.path.join(
         os.environ.get("XDG_CACHE_HOME") or os.path.join(os.path.expanduser("~"), ".cache"),
-        "claude-bughunter")
+        "muse-bughunter")
     return os.path.join(base, "bounty-targets")
 
 
@@ -813,7 +813,7 @@ def load_platform(platform, refresh=False, cache_dir=None, opener=None, log=None
 
 
 def _download(url, opener):
-    req = urllib.request.Request(url, headers={"User-Agent": "claude-bughunter-cbh"})
+    req = urllib.request.Request(url, headers={"User-Agent": "muse-bughunter-cbh"})
     with opener(req, timeout=FETCH_TIMEOUT) as resp:
         body = resp.read(MAX_DOWNLOAD + 1)
     if len(body) > MAX_DOWNLOAD:

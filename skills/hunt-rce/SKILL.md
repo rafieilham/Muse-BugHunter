@@ -4,6 +4,7 @@ description: Hunting skill for rce vulnerabilities. Built from 87 cited public b
 sources: github, hackerone_public
 report_count: 87
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Autonomous Testing Priority
 
@@ -124,6 +125,7 @@ window.location = userControlled  // URL scheme bypass → JS execution
 ### Template Injection Probes
 ```
 # Generic polyglot — works across Jinja2, Twig, Freemarker, Pebble, Velocity
+
 {{7*7}}${7*7}#{7*7}<%= 7*7 %>*{7*7}
 {{'7'*7}}
 {{config}}

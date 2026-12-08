@@ -1,4 +1,5 @@
 # hunt-cache-poison — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Patterns and verifiable public examples behind `hunt-cache-poison`. Operator-grade reference, not a complete enumeration. Cited examples are widely-discussed public cases that any reader can search and verify; uncited patterns are general operator knowledge from public bounty disclosures, CVEs, OWASP guidance, and conference research.
 

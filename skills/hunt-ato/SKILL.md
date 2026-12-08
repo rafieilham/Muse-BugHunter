@@ -13,6 +13,8 @@ report_count: 7
 POST /forgot-password HTTP/1.1
 Host: attacker.com                 # primary Host swap
 # OR keep real Host and add one of:
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
+
 X-Forwarded-Host: attacker.com
 X-Host: attacker.com
 X-Forwarded-Server: attacker.com

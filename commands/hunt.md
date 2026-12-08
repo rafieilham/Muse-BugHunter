@@ -4,6 +4,7 @@ description: "Active vulnerability hunting. Two-track dispatcher — asks Red Te
 ---
 
 # /hunt
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 slim two-track dispatcher. one mode question, one branch, delegate.
 

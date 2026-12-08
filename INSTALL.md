@@ -1,10 +1,11 @@
 # Installation Guide
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](docs/credits.md) for full attribution. For the Meta Muse AI route (MCP bridge, Chrome extension, Open Suite), see [README-MUSE.md](README-MUSE.md).
 
 Step-by-step setup for the Muse-BugHunter skill bundle.
 
 ## Prerequisites
 
-- **Muse** — install from https://Muse.ai/download
+- **Muse** — install from https://claude.ai/download
 - **macOS, Linux, or Windows** — macOS/Linux use the bash installers; Windows uses the native PowerShell installers
 - **Python 3.9+** — for the `cbh` CLI runner
 
@@ -133,9 +134,9 @@ chmod +x scripts/install-community-skills.sh
 pwsh ./scripts/install-community-skills.ps1
 ```
 
-This clones `shuvonsec/Muse-bug-bounty` into `~/security-research/community-skills/` and runs its installer. Useful when you want fresher hunt patterns; not needed for first-time setup.
+This clones `shuvonsec/claude-bug-bounty` into `~/security-research/community-skills/` and runs its installer. Useful when you want fresher hunt patterns; not needed for first-time setup.
 
-> **Windows note:** the upstream `shuvonsec/Muse-bug-bounty` ships its own bash
+> **Windows note:** the upstream `shuvonsec/claude-bug-bounty` ships its own bash
 > installer. `install-community-skills.ps1` runs it through Git-for-Windows `bash`
 > if available, and skips it (with a notice) otherwise. Install Git for Windows
 > (https://git-scm.com).
@@ -162,7 +163,7 @@ cp .env.example .env
 #   H1_API_KEY=your_h1_username:your_h1_token
 ```
 
-> **Important**: Anthropic API and Muse Max are separate billing systems. Max gives you Muse access; the API is pay-per-token. You need both keys (`console.anthropic.com/billing` for the API key) to run the generator.
+> **Important**: Anthropic API and Muse Max are separate billing systems. Max gives you Muse access; the API is pay-per-token. You need both keys (`console.anthropic.com/settings/billing` for the API key) to run the generator.
 
 Run the generator:
 
@@ -258,9 +259,9 @@ This removes the bundle's skills, slash commands, the `hunt.sh`/`hunt.ps1` scrip
 shell-rc source line. Extra harness copies are removed only when the installer
 recorded that it installed to the harness. If you installed extra harness copies
 with an older installer, remove those copies manually. Skills you also installed from the **sister bundle**
-[Muse-OSINT](https://github.com/rafieilham/Muse-OSINT) — `offensive-osint`
+Muse-OSINT — `offensive-osint`
 and `osint-methodology` — are **kept** if Muse-OSINT's manifest still claims them,
-so uninstalling one bundle never breaks the other. (Install backups under
+so uninstalling one bundle never breaks the other. (The Muse-OSINT repo is not currently public, so its link is left out here until it is published.) (Install backups under
 `~/.Muse/install-backups/` are left in place; delete them manually if you want.)
 
 If you installed via the **plugin** instead of the script: `/plugin uninstall Muse-BugHunter@rafieilham`.

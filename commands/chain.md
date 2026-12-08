@@ -4,6 +4,7 @@ description: "Build an exploit chain — given bug A, finds B and C to combine f
 ---
 
 # /chain
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 Build an A→B→C exploit chain for higher severity and payout.
 

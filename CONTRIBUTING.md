@@ -1,4 +1,5 @@
 # Contributing
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](docs/credits.md) for full attribution.
 
 PRs and issues welcome.
 
@@ -13,7 +14,7 @@ PRs and issues welcome.
 
 ## What's NOT in scope
 
-- Substantive modifications to vendored upstream skills — submit those upstream (e.g. to [shuvonsec/Muse-bug-bounty](https://github.com/shuvonsec/Muse-bug-bounty)) and we'll pull them in on the next refresh. Path-consistency tweaks are fine.
+- Substantive modifications to vendored upstream skills — submit those upstream (e.g. to [shuvonsec/claude-bug-bounty](https://github.com/shuvonsec/claude-bug-bounty)) and we'll pull them in on the next refresh. Path-consistency tweaks are fine.
 - Skills that include actual exploitation payloads against specific targets — keep things abstract / class-based
 - Personally-identifiable bug-hunting engagement data — anonymize all examples (target names, account UIDs, endpoint names, bounty amounts)
 - Anything that requires non-MIT-licensed dependencies

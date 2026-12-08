@@ -1,4 +1,5 @@
 # hunt-saml — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Patterns and verifiable public examples behind `hunt-saml`. Operator-grade reference, not a complete enumeration. Cited examples here are academic research, CVE entries, and widely-discussed industry classes any reader can search and verify; uncited patterns are general operator knowledge derived from public SAML library advisories, OASIS specifications, and conference research.
 

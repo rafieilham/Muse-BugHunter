@@ -4,6 +4,7 @@ description: "Hunt HTML Injection — user-supplied input is rendered as raw HTM
 sources: hackerone_public, public_research
 report_count: 6
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## What is HTML Injection
 

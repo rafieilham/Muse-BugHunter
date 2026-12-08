@@ -1,4 +1,5 @@
 # Muse-BugHunter — Usage Guide
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](docs/credits.md) for full attribution. For the Meta Muse AI route (MCP bridge, Chrome extension, Open Suite), see [README-MUSE.md](README-MUSE.md).
 
 A practical guide to using the 85-skill Muse-BugHunter bundle for bug hunting (bounty programs, authorized pentesting, CTFs, vuln research) **and external red-team engagements** against enterprise targets. This document covers what's in the bundle, how it composes, and how to use it on a real engagement from intake through paid bounty (or final client deliverable).
 
@@ -14,15 +15,15 @@ This section is for people who have **never used the bundle before, never used M
 
 It's a collection of 85 markdown files (called **skills**) that turn Muse into a methodical bug-hunting assistant.
 
-Without the bundle, asking Muse *"is this XSS?"* gets you a generic answer. With the bundle installed, the same question loads the `hunt-xss` skill — which contains specific detection patterns from 681+ disclosed reports, the exact payloads that have worked, and a validation gate that prevents you from filing a false-positive bug report.
+Without the bundle, asking Muse *"is this XSS?"* gets you a generic answer. With the bundle installed, the same question loads the `hunt-xss` skill — which contains specific detection patterns — 681 distilled patterns drawn from 633 individually cited disclosed reports, the exact payloads that have worked, and a validation gate that prevents you from filing a false-positive bug report.
 
 You don't "learn" the bundle. You install it once, then describe what you're testing in plain English, and the relevant skill auto-loads. You read it together with Muse and follow the steps.
 
 ### What you DO need before starting
 
 1. **A laptop running macOS, Linux, or Windows** — macOS/Linux use bash, Windows uses native PowerShell.
-2. **Muse installed** (from https://Muse.ai/download) — this is the CLI app, not Muse.ai in your browser.
-3. **A Muse paid plan** (Pro/Team/Max) or an Anthropic API key with credit. Free Muse.ai doesn't include Muse.
+2. **Muse installed** (the CLI app — download from https://claude.ai/download, not the claude.ai web app in your browser).
+3. **A Muse paid plan** (Pro/Team/Max) or an Anthropic API key with credit. The free claude.ai plan doesn't include the Muse CLI.
 4. **The terminal app open** and the willingness to copy-paste 3 commands.
 5. **A target you're authorized to test** — meaning either: (a) you own it, (b) it's on a bug bounty program's in-scope list, (c) you have a signed pentest engagement letter, or (d) it's a deliberately-vulnerable practice site (OWASP Juice Shop, Vulnweb, HackTheBox, etc.).
 
@@ -159,7 +160,7 @@ The stack maps to a 6-phase bug-bounty workflow. Each phase has its own skill se
 |---|---|---|
 | **1. Scope** | Reading program rules, deciding what's in/out, scaffolding the engagement folder | `bug-bounty`, `bb-methodology`, `osint-methodology` + `hunt <target>` shell command |
 | **2. Recon** | Asset discovery, subdomain enum, endpoint mapping, secret hunting | `offensive-osint`, `web2-recon`, `bb-local-toolkit` |
-| **3. Hunt** | Active testing for bugs in specific vuln classes | 58 `hunt-*` skills + 7 enterprise-platform skills (M365/Okta/cloud-IAM/vCenter/VPN/SharePoint/APK) + `security-arsenal` |
+| **3. Hunt** | Active testing for bugs in specific vuln classes | 58 `hunt-*` skills + 8 enterprise-platform skills (M365/Okta/cloud-IAM/vCenter/VPN/SharePoint/APK/iOS) + `security-arsenal` |
 | **4. Validate** | Decide whether a lead is actually a reportable bug | `triage-validation` (7-Question Gate) via `/triage` or `/validate` |
 | **5. Capture** | PoC screenshots, HAR files, evidence redaction | `evidence-hygiene` |
 | **6. Report** | Draft and submit | `report-writing`, `bugcrowd-reporting` |
@@ -225,7 +226,7 @@ Plus `hunt-dispatch` — the meta-router that the `/hunt` slash command uses to 
 
 **How auto-triggering works**: just describe what you're testing — e.g., *"I see a `?url=` parameter on this endpoint"* — and Muse loads only `hunt-ssrf`. You don't invoke them by name. The skill matcher looks at your prose and triggers based on the description field.
 
-### Enterprise platform attack — 7 skills (red-team layer)
+### Enterprise platform attack — 8 skills (red-team layer)
 
 Required for external red-team work where targets are full enterprise estates rather than a single webapp.
 
@@ -237,6 +238,7 @@ Required for external red-team work where targets are full enterprise estates ra
 | `vmware-vcenter-attack` | vSphere / vCenter / Workspace ONE / Aria CVE chain (CVE-2021-21972 → CVE-2024-37085) |
 | `enterprise-vpn-attack` | SSL VPN appliances — Cisco ASA, Fortinet, Citrix NetScaler, PAN GlobalProtect, Pulse/Ivanti, SonicWall, F5 |
 | `apk-redteam-pipeline` | Android APK acquisition → jadx → secret grep → Frida instrumentation |
+| `ios-redteam-pipeline` | iOS red-team pipeline — IPA acquisition, decryption, class-dump, keychain/ATS/pinning analysis, Frida/objection instrumentation |
 | `supply-chain-attack-recon` | Dep-confusion, GH Actions injection, SBOM mining, container registry exposure |
 
 ### Red-team tradecraft — 2 skills
@@ -282,7 +284,7 @@ Required for external red-team work where targets are full enterprise estates ra
 |---|---|---|
 | **Burp MCP** | Muse reads/replays HTTP traffic directly from Burp's proxy history — eliminates manual paste-curl-into-chat | Burp Suite + MCP Server extension (port 9876) → `Muse mcp add burp -s user -- java -jar ~/.BurpSuite/mcp-proxy/mcp-proxy-all.jar` |
 | **`hunt <target>` command** | Scaffolds `~/Targets/<name>/` with Muse.md, scope.md, findings/, evidence/, submissions.txt | macOS/Linux: `source ~/.Muse/scripts/hunt.sh` in `.zshrc` · Windows: `. "$HOME\.Muse\scripts\hunt.ps1"` in `$PROFILE` |
-| **Anthropic API (separate from Muse Max)** | Powers `public-skills-builder` for periodic skill regeneration | `console.anthropic.com/billing` → API key → `export ANTHROPIC_API_KEY=...` |
+| **Anthropic API (separate from Muse Max)** | Powers `public-skills-builder` for periodic skill regeneration | `console.anthropic.com/settings/billing` → API key → `export ANTHROPIC_API_KEY=...` |
 | **HackerOne API** | Pulls disclosed reports for the skill builder | `hackerone.com/settings/api_token` → `H1_API_KEY=username:token` in `.env` |
 
 **Important — Muse Max ≠ API.** Muse Max gives you Muse + chat. The Anthropic API is pay-per-token, billed separately. You need both keys if you want to run skill-generation tools.

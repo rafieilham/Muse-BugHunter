@@ -1,4 +1,5 @@
 # Disclosed Reports — CORS Misconfiguration
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 Pattern library built from public bug bounty reports. The **7 cited below** are clickable and content-verified; the rest of the patterns are operator knowledge from public disclosures and OWASP guidance. This skill's `report_count` was previously asserted without a backing corpus and is now reconciled to what is actually cited (7), per the convention in this directory's README.
 

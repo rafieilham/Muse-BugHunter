@@ -1,4 +1,5 @@
 # Verification — Phase 2C: HackerOne VDP recon (real production target)
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Tests `offensive-osint` + `osint-methodology` + `web2-recon` against a real production target with broad VDP scope. Recon-only — no exploitation. Findings are publicly observable attack-surface details that anyone can re-derive.
 

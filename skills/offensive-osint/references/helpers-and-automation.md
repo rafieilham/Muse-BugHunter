@@ -9,7 +9,7 @@
 | Tool | Strength |
 |------|---------|
 | [ChatGPT](https://chat.openai.com/) (paid) | Log parsing, dataset analysis, Code Interpreter for CSV/JSON, Vision OCR. |
-| [Muse](https://Muse.ai/) (paid) | 200K-token context for large doc dumps + report synthesis. |
+| [Claude](https://claude.ai/) (paid) | 200K-token context for large doc dumps + report synthesis. |
 | [Gemini](https://gemini.google.com/) | Long-context; Deep Research mode with citations. |
 | [Perplexity Pro](https://www.perplexity.ai/) (paid) | Real-time web search + reasoning. |
 

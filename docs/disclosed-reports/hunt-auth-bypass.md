@@ -1,4 +1,5 @@
 # hunt-auth-bypass — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Patterns and verifiable public examples behind `hunt-auth-bypass`. Operator-grade reference, not a complete enumeration. Complements the SAML-XSW / parser-differential / JWT patterns already grounded in `SKILL.md` (incl. GitHub Enterprise CVE-2025-25291/25292). Targets genericized; report URLs cited.
 

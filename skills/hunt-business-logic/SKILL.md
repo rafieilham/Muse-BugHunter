@@ -4,6 +4,7 @@ description: Hunting skill for business logic vulnerabilities. Built from 25 cit
 sources: hackerone_public, github
 report_count: 25
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -69,6 +70,7 @@ Asset types that pay: checkout flows, subscription endpoints, callback/verificat
 **Rate limit bypass via header rotation:**
 ```bash
 # Rotate X-Forwarded-For to bypass IP rate limiting
+
 for i in $(seq 1 100); do
   curl -s -X POST https://target.com/api/subscribe \
     -H "X-Forwarded-For: 10.0.0.$i" \

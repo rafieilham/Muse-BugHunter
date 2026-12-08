@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-cbh — claude-bughunter CLI.
+mbh/cbh — Muse-BugHunter CLI.
 
 Bridges the repo's skill content into a real runner. These subcommands compose
 the engagement loop:
@@ -58,7 +58,7 @@ REPORTS_DIR = REPO_ROOT / "docs" / "disclosed-reports"
 # Clone mode = the live repo is present (skills/ on disk). Otherwise we're
 # pip-installed and fall back to the bundled cbh/data/skill_index.json.
 CLONE_MODE = SKILLS_DIR.is_dir() and any(SKILLS_DIR.iterdir()) if SKILLS_DIR.exists() else False
-REPO_URL = "https://github.com/elementalsouls/Claude-BugHunter"
+REPO_URL = "https://github.com/rafieilham/Muse-BugHunter"
 
 _BUNDLED_INDEX: dict | None = None
 
@@ -406,7 +406,7 @@ def cmd_recon(args: argparse.Namespace) -> int:
     say(f"  HTTP-live:         {len(live)}")
     say(f"  Output:            {out_dir}")
     say()
-    say(f"  Next: {color('cbh classify <url>', 'bold')} for fast pattern-match, or {color('/hunt <target>', 'bold')} in Claude Code for full LLM-driven hunting")
+    say(f"  Next: {color('cbh classify <url>', 'bold')} for fast pattern-match, or {color('/hunt <target>', 'bold')} in Muse for full LLM-driven hunting")
     return 0
 
 
@@ -644,7 +644,7 @@ def cmd_classify(args: argparse.Namespace) -> int:
     say(f"  3. Apply OOB-Or-It-Didn't-Happen Gate before claiming success")
     say(f"  4. {color('cbh triage <finding.md>', 'bold')} once you have a candidate finding")
     say()
-    say(color("Need richer context? In a Claude Code conversation:", "dim"))
+    say(color("Need richer context? In a Muse conversation:", "dim"))
     say(color(f"   /hunt <url>     — full hunt-dispatch routing with LLM judgment", "dim"))
     say(color(f"   /chain          — build A→B→C exploit chains", "dim"))
     return 0
@@ -1142,7 +1142,7 @@ def cmd_surface(args: argparse.Namespace) -> int:
     if idf:
         say(color(f"  identity fabric: {', '.join(idf.keys())}", "cyan"))
     say()
-    say(f"  Next: {color('/hunt ' + target, 'bold')} in Claude Code, "
+    say(f"  Next: {color('/hunt ' + target, 'bold')} in Muse, "
         f"or {color('cbh classify <url>', 'bold')} for a single URL")
     return 0
 
@@ -1232,10 +1232,10 @@ def main() -> int:
             pass
     parser = argparse.ArgumentParser(
         prog="cbh",
-        description=("claude-bughunter CLI — terminal-native deterministic runner.\n"
+        description=("muse-bughunter CLI (mbh) — terminal-native deterministic runner.\n"
                      "SECONDARY interface; slash commands (/hunt, /recon, /triage, /report) "
-                     "in Claude Code are PRIMARY. Use cbh for CI/CD, scripted runs, "
-                     "deterministic verification, or when not in a Claude Code session."),
+                     "in Muse are PRIMARY. Use mbh for CI/CD, scripted runs, "
+                     "deterministic verification, or when not in a Muse session."),
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog=textwrap.dedent("""\
             Examples:
@@ -1247,7 +1247,7 @@ def main() -> int:
               cbh scope import h1:acme -o ~/Targets/acme/scope.md
 
             For LLM-driven hunting with full skill context, use the slash commands
-            inside Claude Code: /hunt /recon /triage /report /validate /chain /autopilot
+            inside Muse: /hunt /recon /triage /report /validate /chain /autopilot
             See docs/cbh-cli.md for the "when to use which" matrix.
             """),
     )

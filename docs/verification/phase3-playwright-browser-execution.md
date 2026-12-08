@@ -1,4 +1,5 @@
 # Verification — Phase 3.1: Playwright browser-execution harness
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Closes the "source-verified only" gap from Phase 2F. Real headless Chromium executes the payloads and we read the DOM / nav chain to confirm. Three browser-side tests, three honest outcomes — including a **correction** to a Phase 2F overclaim that source-verification missed.
 

@@ -1,4 +1,5 @@
 # Scope Hardening Pass — Design
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../credits.md) for full attribution.
 
 **Date:** 2026-11-22
 **Status:** Design, awaiting approval

@@ -5,6 +5,7 @@ sources: community, operator_experience
 ---
 
 # TRIAGE & VALIDATION
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 One wrong answer = STOP **this finding**. Kill **the finding**. Move on **to the next test class**.
 

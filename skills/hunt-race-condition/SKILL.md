@@ -4,6 +4,7 @@ description: Hunting skill for race condition vulnerabilities. Built from 10 cit
 sources: github, hackerone_public, portswigger_research, flatt_security
 report_count: 10
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Firing a race — two primitives (tooling-agnostic)
 
@@ -122,6 +123,7 @@ await useVoucher(); await deductBalance();
 ### Turbo Intruder — Basic Parallel Race
 ```python
 # turbo_intruder_race.py
+
 def queueRequests(target, wordlists):
     engine = RequestEngine(endpoint=target.endpoint,
                            concurrentConnections=1,

@@ -4,6 +4,7 @@ description: "Meme coin and token security scan — checks for rug pull vectors 
 ---
 
 # /token-scan
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 Fast rug pull detection for meme coins and token contracts. Covers EVM (Solidity) and Solana (Rust/Anchor).
 

@@ -1,4 +1,5 @@
 # Verification — Phase 2E: JWT alg=none + GraphQL + race condition
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Path B: skill-area breadth. Three additional bug classes verified live against a custom Flask lab. Each exercises a distinct skill (`hunt-api-misconfig`, `hunt-graphql`, `hunt-race-condition`) using payloads quoted directly from the skill content.
 

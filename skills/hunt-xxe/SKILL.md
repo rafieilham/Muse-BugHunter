@@ -4,6 +4,7 @@ description: Hunting skill for xxe vulnerabilities. Built from 21 cited public b
 sources: github, hackerone_public, assetnote_research, splunk_security
 report_count: 21
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -186,6 +187,7 @@ Needs zero network egress. Local DTD paths differ per distro (yelp/docbookx is c
 ### Content-Type Swap (JSON to XML)
 ```bash
 # Original JSON request
+
 curl -X POST https://target.com/api/endpoint \
   -H "Content-Type: application/json" \
   -d '{"user":"test"}'

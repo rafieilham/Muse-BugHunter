@@ -5,6 +5,7 @@ sources: community
 ---
 
 # Regression Hunting: Diff-Based Re-Testing
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 Programs redeploy constantly. A fresh `cbh recon` on a target you tested last month
 re-surfaces hundreds of hosts/endpoints you already cleared, burning tokens and time

@@ -4,6 +4,7 @@ description: Hunt ASP.NET-specific surface — ViewState deserialization (signed
 sources: github, authorized-engagement
 report_count: 5
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -125,6 +126,7 @@ Set-Cookie: ASP.NET_SessionId=...; SameSite=None  (suggests cross-origin embeddi
 curl -sk -X POST "https://target.example/page.aspx" \
   --data "__VIEWSTATE=AAAA&__VIEWSTATEGENERATOR=AAAA"
 # Inspect body for:
+
 #  - "Validation of viewstate MAC failed" → confirms signed ViewState
 #  - "The state information is invalid for this page" → confirms ALTERNATE parser path
 #  - "Version Information: Microsoft .NET Framework Version:X.X.XXXXX" → exact patch level

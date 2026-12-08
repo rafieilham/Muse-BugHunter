@@ -8,7 +8,7 @@
     {
       "name": "muse-bughunter",
       "source": "./",
-      "description": "85-skill bug-hunting & external red-team bundle ported for Meta Muse AI, Chrome Extension, and Open Suite \u2014 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains, deterministic fail-closed scope gate, 7-Question triage, read-only verifier, HackerOne MCP, and Dual-Transport Muse MCP Bridge (stdio + Streamable HTTP/REST).",
+      "description": "85-skill bug-hunting & external red-team bundle ported for Meta Muse AI, Chrome Extension, and Open Suite \u2014 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains, deterministic fail-closed scope gate, 7-Question triage, read-only verifier, HackerOne MCP, and Dual-Transport Muse MCP Bridge (stdio + Streamable HTTP/REST), and 16 slash commands.",
       "version": "2.1.0-muse.1",
       "category": "security",
       "tags": [

@@ -4,6 +4,7 @@ description: "Hunt fintech-specific GraphQL vulnerabilities: money-movement muta
 sources: owasp_api_top10_2023, public_research
 report_count: 0
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Why Fintech GraphQL Is a Different Risk Class
 

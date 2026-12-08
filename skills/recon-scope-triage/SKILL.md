@@ -4,6 +4,7 @@ description: Triage ASM/recon output for ownership before testing — separate t
 sources: authorized-engagement
 report_count: 1
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use this skill
 
@@ -39,6 +40,7 @@ The two failure modes this skill prevents:
 Automated `.env` / `.git` / `actuator` / admin-panel "Criticals" are overwhelmingly **soft-404s**: SPA/framework catch-alls returning HTTP 200 (or 403) for *every* path. Verify EACH before believing it:
 ```bash
 # the "finding"
+
 curl -s -o /tmp/a -w "%{http_code} %{size_download}\n" https://host.target.com/.env
 # a junk control on the same host
 curl -s -o /tmp/b -w "%{http_code} %{size_download}\n" https://host.target.com/zzz-nonsense-$RANDOM

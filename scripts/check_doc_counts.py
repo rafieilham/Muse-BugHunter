@@ -64,8 +64,8 @@ CHECKS = [
     ("README.md", r"Also ships \*\*(\d+) slash commands\*\*", "commands", "documentation table footer"),
     ("README.md", r"\(8 of (\d+) skills \+ (\d+) slash commands\)", ("total", "commands"), "vendored-foundation credit"),
     ("SECURITY.md", r"installing (\d+) `SKILL\.md` files", "total", "supply-chain-trust intro"),
-    ("USAGE.md", r"the (\d+)-skill Claude-BugHunter bundle", "total", "doc intro"),
-    ("USAGE.md", r"copies (\d+) skills \+ (\d+) commands into Claude Code", ("total", "commands"), "quickstart code block"),
+    ("USAGE.md", r"the (\d+)-skill Muse-BugHunter bundle", "total", "doc intro"),
+    ("USAGE.md", r"copies (\d+) skills \+ (\d+) commands into Muse", ("total", "commands"), "quickstart code block"),
     ("USAGE.md", r"(\d+) `hunt-\*` skills \+ \d+ enterprise-platform skills", "hunt", "phase-3 architecture table row"),
     ("USAGE.md", r"### Hunt — (\d+) per-class web skills", "hunt", "skill-inventory section header"),
     ("USAGE.md", r"installs all (\d+) skills, (\d+) commands", ("total", "commands"), "setup-for-someone-new summary"),
@@ -81,12 +81,12 @@ CHECKS = [
     #     and used to drift silently because nothing checked them (banner COMMANDS
     #     stat was stale at 15 while the rest said 16). Added so a count bump that
     #     misses any of them fails CI instead of becoming a bug report. ---
-    (".claude-plugin/marketplace.json", r'"(\d+)-skill bug-hunting', "total", "marketplace.json description skill count"),
-    (".claude-plugin/marketplace.json", r"(\d+) hunt-\* web/vuln-class", "hunt", "marketplace.json hunt count"),
-    (".claude-plugin/marketplace.json", r"(\d+) slash commands", "commands", "marketplace.json command count"),
-    (".claude-plugin/plugin.json", r'"(\d+)-skill bug-hunting', "total", "plugin.json description skill count"),
-    (".claude-plugin/plugin.json", r"(\d+) hunt-\* web/vuln-class", "hunt", "plugin.json hunt count"),
-    (".claude-plugin/plugin.json", r"(\d+) slash commands included", "commands", "plugin.json command count"),
+    (".muse-plugin/marketplace.json", r'"(\d+)-skill bug-hunting', "total", "marketplace.json description skill count"),
+    (".muse-plugin/marketplace.json", r"(\d+) hunt-\* web/vuln-class", "hunt", "marketplace.json hunt count"),
+    (".muse-plugin/marketplace.json", r"(\d+) slash commands", "commands", "marketplace.json command count"),
+    (".muse-plugin/plugin.json", r'"(\d+)-skill bug-hunting', "total", "plugin.json description skill count"),
+    (".muse-plugin/plugin.json", r"(\d+) hunt-\* web/vuln-class", "hunt", "plugin.json hunt count"),
+    (".muse-plugin/plugin.json", r"(\d+) slash commands", "commands", "plugin.json command count"),
     ("docs/_config.yml", r"operator\. (\d+) skills,", "total", "_config.yml site-description skill count"),
     ("docs/index.md", r"\*\*(\d+) skills\*\* across recon", "total", "docs/index.md intro skill count"),
     ("docs/index.md", r"across recon, (\d+) web-app vuln-class", "hunt", "docs/index.md hunt count"),
@@ -104,7 +104,7 @@ CHECKS = [
       for d in ("assets", "docs/assets")
       for pattern, key, label in (
           (r"with (\d+) skills mapped to phases", "total", "desc skill count"),
-          (r"Claude-BugHunter — (\d+) skills, 6-phase workflow", "total", "title skill count"),
+          (r"Muse-BugHunter — (\d+) skills, 6-phase workflow", "total", "title skill count"),
           (r">(\d+) hunt-\* skills<", "hunt", "hunt column count"))],
     *[(f"{d}/capability-map.svg", pattern, "total", f"{d} capability-map {label}")
       for d in ("assets", "docs/assets")

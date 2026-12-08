@@ -1,4 +1,5 @@
 # hunt-subdomain — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Cited public examples behind `hunt-subdomain`. The **9 cited below** are clickable, content-verified HackerOne disclosures; the methodology an operator runs lives in `skills/hunt-subdomain/SKILL.md`. This skill previously asserted `report_count: 3` with no backing corpus in this directory; it is now reconciled to what is actually cited (9), per the convention in this directory's README.
 

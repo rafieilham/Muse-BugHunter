@@ -9,7 +9,10 @@ description = "Muse-BugHunter — 85-skill bug-bounty & red-team bundle + Dual-T
 readme = "README-MUSE.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-authors = [{ name = "Sachin Sharma (upstream Muse-BugHunter)" }]
+authors = [
+  { name = "Sachin Sharma (upstream Claude-BugHunter)" },
+  { name = "Muhammad Rafie Ilham (Muse adaptation)" },
+]
 keywords = ["security", "bug-bounty", "recon", "muse-ai", "mcp", "pentest"]
 dependencies = []
 

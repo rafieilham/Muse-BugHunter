@@ -4,6 +4,7 @@ description: "Mandatory pre-flight scope check — verify an asset is in scope B
 ---
 
 # /scope
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 The mandatory pre-flight gate. Verify a host or URL is in scope **before** any
 active testing. Scope is enforced in **code** (`engine/scope.py`), not by LLM

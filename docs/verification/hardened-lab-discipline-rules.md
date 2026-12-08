@@ -1,4 +1,5 @@
 # Verification — Phase 2D: hardened lab discipline-rule stress test
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > This is the test that matters most. A custom Flask lab with **real defenses** (prepared statements, output encoding, rate limits) AND **intentional FP-shaped behaviors** (URL echoing without fetching, response-body reflection without DOM XSS, server-policy filters that look like file-existence oracles, noisy timing leaks).
 >

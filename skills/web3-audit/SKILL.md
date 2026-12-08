@@ -5,6 +5,7 @@ sources: public_research, community
 ---
 
 # WEB3 SMART CONTRACT AUDIT
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 10 bug classes. Pre-dive kill signals. Foundry PoC template. Real paid examples.
 

@@ -4,6 +4,7 @@ description: "Smart contract security audit — runs through 10 bug class checkl
 ---
 
 # /web3-audit
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 Smart contract security audit using the 10-bug-class methodology.
 

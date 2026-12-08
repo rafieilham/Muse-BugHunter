@@ -4,6 +4,7 @@ description: Cloud IAM red-team attack chain across AWS, Azure, GCP — focused 
 sources: aws-iam-docs, azure-rbac-docs, gcp-iam-docs, hackingthe.cloud, pacu, peirates, prowler, rhinosecuritylabs_research, hackerone_public
 report_count: 6
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use
 
@@ -25,6 +26,7 @@ Do NOT use for:
 
 ```bash
 # AWS access key patterns
+
 AKIA[0-9A-Z]{16}                # IAM user access key (long-term)
 ASIA[0-9A-Z]{16}                # STS temporary credential
 AGPA[0-9A-Z]{16}                # IAM group

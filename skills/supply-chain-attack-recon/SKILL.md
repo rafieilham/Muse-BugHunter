@@ -4,6 +4,7 @@ description: External recon for software supply-chain attack surface — package
 sources: alex-birsan-dependency-confusion, supply-chain-research, github-actions-security, cisa-advisories, mandiant-tag, github-security-blog, snyk-research
 report_count: 12
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use
 
@@ -44,6 +45,7 @@ Target Org
 TARGET="<brand>"  # set to target brand name
 
 # Direct guesses
+
 for guess in $TARGET "${TARGET}-tech" "${TARGET}corp" "${TARGET}-io" "${TARGET}-eng"; do
   curl -sI "https://github.com/$guess" | grep -E "HTTP|status" | head -1
 done

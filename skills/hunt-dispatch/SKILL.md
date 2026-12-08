@@ -6,6 +6,7 @@ report_count: 0
 ---
 
 # hunt-dispatch
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 skill-set loader for `/hunt`. one concept (which skills to load), one place.
 

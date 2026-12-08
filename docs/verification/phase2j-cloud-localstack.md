@@ -1,4 +1,5 @@
 # Verification — Phase 2J: cloud misconfig + IAM chain (LocalStack)
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Cloud verification without burning real AWS dollars. LocalStack 3.0 (community edition, no license needed) emulates S3, IAM, and STS. Tests `hunt-cloud-misconfig`'s public-bucket scenario and `cloud-iam-deep`'s key-to-AssumeRole chain.
 

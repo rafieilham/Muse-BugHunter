@@ -11,8 +11,9 @@ permalink: /
 
 # Muse-BugHunter
 {: .fs-9 }
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](credits.md) for full attribution.
 
-A drop-in [Muse skill](https://docs.Muse.com/en/docs/Muse-code/skills)
+A drop-in [Muse skill](https://code.claude.com/docs/en/skills)
 bundle that makes Muse behave like a senior bug-hunting researcher or red-team
 operator — it knows the techniques, the chain templates, the VRT mappings, the
 platform CVE chains, and the hygiene, and it stays in scope.

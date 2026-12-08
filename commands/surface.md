@@ -4,6 +4,7 @@ description: "Show ranked attack surface for a target from its recon manifest + 
 ---
 
 # /surface
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 View the prioritized attack surface for a target.
 

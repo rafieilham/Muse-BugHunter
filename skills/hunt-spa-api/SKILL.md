@@ -4,6 +4,7 @@ description: Discover a single-page-app's hidden backend API from its public JS 
 sources: authorized-engagement
 curation: uncited
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use this skill
 
@@ -25,6 +26,7 @@ DO NOT skip this because "the app needs login" — that's exactly when this pays
 ```bash
 curl -s https://console.target.com/ -o index.html
 # React/CRA:
+
 grep -oE '/static/js/[^"]+\.js' index.html
 # Next.js:
 grep -oE '/_next/static/[^"]+\.js' index.html

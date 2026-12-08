@@ -4,6 +4,7 @@ description: "Quick 7-Question Gate triage on a finding before writing a report.
 ---
 
 # /triage
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 Quick triage to decide: submit or kill?
 

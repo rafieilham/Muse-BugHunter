@@ -1,4 +1,5 @@
 # hunt-laravel — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Cited public examples behind `hunt-laravel`. The **3 cited below** are clickable, content-verified HackerOne disclosures; the methodology an operator runs lives in `skills/hunt-laravel/SKILL.md`. This skill previously asserted `report_count: 14` with no backing corpus in this directory; it is now reconciled to what is actually cited (3), per the convention in this directory's README.
 

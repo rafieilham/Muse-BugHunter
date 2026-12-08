@@ -4,6 +4,7 @@ description: Hunting skill for oauth vulnerabilities. Built from 22 cited public
 sources: github, hackerone_public, salt_labs, descope, detectify_labs, harel_research
 report_count: 22
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -131,6 +132,7 @@ intent://
 ### redirect_uri Bypass Payloads
 ```
 # Host confusion
+
 https://evil.com#legit.com
 https://legit.com.evil.com
 https://legit.com@evil.com

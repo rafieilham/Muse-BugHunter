@@ -1,4 +1,5 @@
 # hunt-llm-ai — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Patterns and verifiable public examples behind `hunt-llm-ai`. Operator-grade reference, not a complete enumeration. Targets genericized; report URLs cited. Distilled from disclosed HackerOne reports, never verbatim — read the source for the full technique. Complements the skill's False-Positive Gate: a citation here shows the *shape* that was paid, not that your instance reproduces it.
 

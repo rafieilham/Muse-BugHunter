@@ -4,6 +4,7 @@ description: "Hunt Session Management vulnerabilities — session fixation (no r
 sources: hackerone_public, portswigger_research, owasp_wstg
 report_count: 2
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Autonomous Testing Priority
 

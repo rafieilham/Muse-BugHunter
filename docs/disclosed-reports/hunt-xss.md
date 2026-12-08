@@ -1,4 +1,5 @@
 # hunt-xss — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Patterns and verifiable public examples behind `hunt-xss`. Operator-grade reference, not a complete enumeration. The **29 cited below** are clickable, content-verified HackerOne disclosures; the research entries under them (Heyes/PortSwigger, Cure53, the Shopify class, the JSONP-CVE pattern) are topic-level grounding kept as-is, and the remaining patterns are operator knowledge from public disclosures. This skill's `report_count` was previously asserted without a backing corpus and is now reconciled to what is actually cited (29), per the convention in this directory's README.
 

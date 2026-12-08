@@ -1,4 +1,5 @@
 # Verification — Phase 2I: LLM AI + full ATO chain
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Two more skill areas. LLM prompt injection (direct + indirect + tool-use exfil) covering OWASP ASI01-ASI03 patterns. Full ATO chain via host-header injection in password reset + silent email change. Mock LLM behavior is deterministic and reproducible.
 

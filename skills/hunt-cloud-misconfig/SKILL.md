@@ -10,6 +10,8 @@ report_count: 6
 ### S3 / GCS / Azure Blob
 ```bash
 # S3 listing
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
+
 curl -s "https://TARGET-NAME.s3.amazonaws.com/?max-keys=10"
 aws s3 ls s3://target-bucket-name --no-sign-request
 

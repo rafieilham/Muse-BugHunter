@@ -5,6 +5,7 @@ sources: community, public_research
 ---
 
 # WEB2 RECON PIPELINE
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 Full asset discovery from nothing to a prioritized URL list ready for hunting.
 

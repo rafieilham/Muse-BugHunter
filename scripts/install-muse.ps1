@@ -1,4 +1,5 @@
-# install-muse.ps1 - Pasang skill, command, dan konfigurasi Muse-BugHunter ke %USERPROFILE%\.muse$ErrorActionPreference = "Stop"
+# install-muse.ps1 - Pasang skill, command, dan konfigurasi Muse-BugHunter ke %USERPROFILE%\.muse
+$ErrorActionPreference = "Stop"
 $RepoDir = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $MuseHome = if ($env:MUSE_HOME) { $env:MUSE_HOME } else { Join-Path $HOME ".muse" }
 
@@ -11,6 +12,19 @@ Copy-Item -Recurse -Force (Join-Path $RepoDir "skills\*") (Join-Path $MuseHome "
 
 Write-Host "[*] Menyalin 16 workflow command ke $MuseHome\commands ..."
 Copy-Item -Recurse -Force (Join-Path $RepoDir "commands\*") (Join-Path $MuseHome "commands")
+
+Write-Host "[*] Memasang CLI mbh/cbh (editable, tanpa dependensi eksternal)..."
+$pyExe = $null
+foreach ($candidate in 'py', 'python', 'python3') {
+  if (Get-Command $candidate -ErrorAction SilentlyContinue) { $pyExe = $candidate; break }
+}
+if ($pyExe) {
+  if ($pyExe -eq 'py') { & py -3 -m pip install --no-deps --no-build-isolation -e $RepoDir >$null 2>&1 }
+  else { & $pyExe -m pip install --no-deps --no-build-isolation -e $RepoDir >$null 2>&1 }
+  if ($LASTEXITCODE -ne 0) { Write-Host "    (pip install gagal - lanjutkan tanpa CLI mbh/cbh)" }
+} else {
+  Write-Host "    (Python tidak ditemukan - lewati pemasangan CLI mbh/cbh)"
+}
 
 Write-Host ""
 Write-Host "[+] Instalasi Muse-BugHunter selesai!"

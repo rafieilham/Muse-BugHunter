@@ -10,7 +10,7 @@
 #
 # Use this script only when you want to pull the LATEST upstream content
 # (newer hunt-* patterns, updated VRT mappings, etc.) into your
-# ~\.Muse\. It clones shuvonsec/Muse-bug-bounty into
+# ~\.Muse\. It clones shuvonsec/claude-bug-bounty into
 # ~\security-research\community-skills\ and runs its installer.
 #
 # Note: this updates ~\.Muse\ but does NOT update the bundled snapshot
@@ -30,14 +30,14 @@ if (-not (Test-Path -LiteralPath $CommunityDir)) {
     New-Item -ItemType Directory -Force -Path $CommunityDir | Out-Null
 }
 
-# === shuvonsec/Muse-bug-bounty (foundation) ===
-$repoDir = Join-Path $CommunityDir 'Muse-bug-bounty'
+# === shuvonsec/claude-bug-bounty (foundation) ===
+$repoDir = Join-Path $CommunityDir 'claude-bug-bounty'
 if (-not (Test-Path -LiteralPath $repoDir)) {
-    Write-Host "Cloning shuvonsec/Muse-bug-bounty..."
-    & git clone --depth=1 https://github.com/shuvonsec/Muse-bug-bounty.git $repoDir
+    Write-Host "Cloning shuvonsec/claude-bug-bounty..."
+    & git clone --depth=1 https://github.com/shuvonsec/claude-bug-bounty.git $repoDir
     if ($LASTEXITCODE -ne 0) { throw "git clone failed (exit $LASTEXITCODE)" }
 } else {
-    Write-Host "shuvonsec/Muse-bug-bounty already cloned -- pulling latest"
+    Write-Host "shuvonsec/claude-bug-bounty already cloned -- pulling latest"
     Push-Location $repoDir
     try {
         & git pull --ff-only

@@ -1,8 +1,8 @@
 # Recon → Hunt Manifest
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](credits.md) for full attribution.
 
 `manifest.json` is the data contract between the **recon** phase
-([Muse-OSINT](https://github.com/rafieilham/Muse-OSINT) · `offensive-osint` ·
-`cbh recon`) and the **hunt** phase (Muse-BugHunter · `hunt` · `cbh surface` · `/hunt`).
+(Muse-OSINT · `offensive-osint` · `cbh recon` — the Muse-OSINT repo is not currently public) and the **hunt** phase (Muse-BugHunter · `hunt` · `cbh surface` · `/hunt`).
 One file, written to `recon/<target>/manifest.json`, that the hunt side ingests so recon
 output flows straight into the engagement instead of being re-typed.
 

@@ -4,6 +4,7 @@ description: Client-facing red-team deliverable format — codifies the Subject 
 sources: authorized-engagement-deliverable, enterprise-redteam-report-conventions
 report_count: 1
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use
 
@@ -165,6 +166,7 @@ Each finding MUST have reproducible steps. The PoC section is what proves the fi
 
 ```bash
 # Prerequisite: pandoc installed
+
 brew install pandoc
 
 # Convert

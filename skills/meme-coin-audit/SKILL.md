@@ -5,6 +5,7 @@ sources: public_research
 ---
 
 # MEME COIN & TOKEN SECURITY AUDIT
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 Fast-kill rug pull detection and deep token security analysis for EVM and Solana meme coins.
 

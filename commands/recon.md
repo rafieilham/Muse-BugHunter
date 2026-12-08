@@ -4,6 +4,7 @@ description: "Run full recon pipeline on a target — subdomain enum (Chaos API 
 ---
 
 # /recon
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 Run the full recon pipeline on a target and produce a prioritized attack surface.
 

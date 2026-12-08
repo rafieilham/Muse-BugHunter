@@ -4,6 +4,7 @@ description: Hunting skill for sqli vulnerabilities. Built from 29 cited public 
 sources: github, hackerone_public, github_security_advisories, snyk_research, sonarsource_research
 report_count: 29
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Autonomous Testing Priority
 
@@ -200,6 +201,7 @@ username[$regex]=.*&password[$regex]=.*
 **PHP Hash/Array Injection:**
 ```
 # Replace scalar with array
+
 param[key]=value
 param[$gt]=0
 param[$ne]=null

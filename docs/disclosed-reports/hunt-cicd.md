@@ -1,4 +1,5 @@
 # hunt-cicd — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Cited public examples behind `hunt-cicd`. The **2 cited below** are clickable, content-verified HackerOne disclosures; the methodology an operator runs lives in `skills/hunt-cicd/SKILL.md`. This skill previously asserted `report_count: 18` with no backing corpus in this directory; it is now reconciled to what is actually cited (2), per the convention in this directory's README. The class is under-represented in standalone disclosures: pipeline bugs are usually filed under their impact class (RCE, file read, source leak), so the count reflects only the reports whose public subject is the pipeline itself, not the number of pipeline patterns worth hunting.
 

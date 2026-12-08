@@ -1,4 +1,5 @@
 # `cbh` — Muse-BugHunter CLI
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](credits.md) for full attribution.
 
 > **Secondary interface — slash commands are primary.** Inside a Muse conversation, use the slash commands (`/recon`, `/hunt`, `/triage`, `/report`, `/validate`, `/chain`, `/autopilot`, `/scope`, etc.) — they leverage the full skill content and the LLM's judgment.
 >
@@ -6,7 +7,7 @@
 >
 > **Availability — three ways to run `cbh`:**
 > 1. **From a git clone** (no install): `python3 scripts/cbh.py <cmd>` — uses the live `skills/` + `docs/disclosed-reports/`.
-> 2. **Installed standalone** (works without the repo): `pipx install Muse-BugHunter` (released, version-pinnable; or `pipx install git+https://github.com/rafieilham/Muse-BugHunter` for the tip of main, or `pip install .` from a clone). Gives you a global `cbh` backed by a bundled skill index; recon output goes to `./recon/` (override with `--out`), and skill/report pointers link to GitHub.
+> 2. **Installed standalone** (works without the repo): `pipx install git+https://github.com/rafieilham/Muse-BugHunter` for the tip of main (or `pip install .` from a clone). Once the first PyPI release lands (see [RELEASING.md](../RELEASING.md)), `pipx install Muse-BugHunter` will be the version-pinnable path. Gives you a global `cbh` backed by a bundled skill index; recon output goes to `./recon/` (override with `--out`), and skill/report pointers link to GitHub.
 > 3. It does **not** ship with the plugin — the plugin provides skills + slash commands only.
 >
 > Regenerate the bundled index after editing skills: `python3 scripts/gen_skill_index.py`.

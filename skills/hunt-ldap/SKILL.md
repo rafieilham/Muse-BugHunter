@@ -6,6 +6,7 @@ report_count: 0
 ---
 
 # HUNT-LDAP — LDAP Injection & XPath Injection
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 > Grounding note: LDAP injection is rarely disclosed with verbatim payloads on
 > public platforms (most live on internal-pentest reports). This skill is

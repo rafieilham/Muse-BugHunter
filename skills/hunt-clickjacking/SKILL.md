@@ -4,6 +4,7 @@ description: "Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestor
 sources: hackerone_public, public_research
 report_count: 6
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## What is Clickjacking
 

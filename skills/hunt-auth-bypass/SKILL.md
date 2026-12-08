@@ -4,6 +4,7 @@ description: Hunting skill for auth bypass vulnerabilities. Built from 12 public
 sources: github, hackerone_public, github_security_lab, projectdiscovery_research
 report_count: 5
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -168,6 +169,7 @@ curl -s -X POST https://target.com/xmlrpc.php \
 </methodCall>'
 
 # If 200 with method list → XMLRPC is enabled, test auth:
+
 curl -s -X POST https://target.com/xmlrpc.php \
   -H "Content-Type: text/xml" \
   -d '<?xml version="1.0"?>

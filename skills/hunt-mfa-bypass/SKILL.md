@@ -4,6 +4,7 @@ description: "Hunt MFA / 2FA bypass — 7 distinct patterns. (1) MFA not enforce
 sources: hackerone_public, cve_database, nist_800_63b, public_research
 report_count: 5
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Autonomous Testing Priority
 
@@ -43,6 +44,7 @@ This is the go-to when there is no leaked code and no skip/replay path. Some app
 ### Pattern 1: No Rate Limit on OTP
 ```bash
 # Test with ffuf — all 1M 6-digit codes
+
 ffuf -u "https://target.com/api/verify-otp" \
   -X POST -H "Content-Type: application/json" \
   -H "Cookie: session=YOUR_SESSION" \

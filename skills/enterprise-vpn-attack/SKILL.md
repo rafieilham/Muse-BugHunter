@@ -4,6 +4,7 @@ description: External SSL VPN / remote-access appliance attack matrix — Cisco 
 sources: authorized-engagement, public-advisories, cisa-kev
 report_count: 1
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use this skill
 
@@ -27,6 +28,7 @@ DO NOT use for:
 ```bash
 curl -skI 'https://target/+CSCOE+/logon.html' | head -10
 # Look for: Set-Cookie: webvpn=; X-Frame-Options: SAMEORIGIN; CSP: ... block-all-mixed-content
+
 # Login page contains: "AnyConnect", "CSCOE", "logon.html"
 ```
 ASA version: not banner-disclosed in modern builds; need to derive from JS file paths or test specific paths.

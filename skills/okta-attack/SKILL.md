@@ -4,6 +4,7 @@ description: Okta-as-IdP red-team attack chain — tenant discovery, user enumer
 sources: public-okta-docs, idp-redteam-knowledge, disclosed-incidents
 report_count: 8
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use this skill
 
@@ -27,6 +28,7 @@ DO NOT use for:
 ### Direct guesses
 ```bash
 # Tenant subdomains often match the brand
+
 # Replace these with your target's actual tenant slug candidates:
 for tenant in target-brand target-brand-ltd target-sister-brand target-brand-short target-other-variant; do
   for region in okta okta-emea oktapreview; do

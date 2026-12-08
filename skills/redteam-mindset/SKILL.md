@@ -4,6 +4,7 @@ description: Red-team operator discipline — the mindset corrections that separ
 sources: authorized-engagement
 report_count: 1
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use this skill
 

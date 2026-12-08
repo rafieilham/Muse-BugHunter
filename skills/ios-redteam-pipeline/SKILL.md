@@ -4,6 +4,7 @@ description: End-to-end iOS red-team pipeline — IPA acquisition (App Store ext
 sources: public_research, frida_docs, objection_docs, owasp_mastg
 report_count: 0
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use this skill
 
@@ -25,6 +26,7 @@ DO NOT use for:
 
 ```bash
 # App Store search API (no auth, no scraping needed)
+
 curl -s "https://itunes.apple.com/search?term=<brand>&country=us&entity=software&limit=50" | python3 -m json.tool
 
 # Pull the full metadata for a known bundle ID (once you have one)

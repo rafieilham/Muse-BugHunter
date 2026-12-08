@@ -1,4 +1,5 @@
 # Design — Live disclosed-report body fetch (`get_report` MCP tool)
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../credits.md) for full attribution.
 
 Date: 2026-11-19
 Status: DRAFT — awaiting maintainer approval (nothing built yet)

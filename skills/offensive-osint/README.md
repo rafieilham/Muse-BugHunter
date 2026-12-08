@@ -72,7 +72,7 @@ Highlights:
 cp SKILL.md ~/.Muse/skills/offensive-osint/SKILL.md
 cp scripts/secret_scan.py ~/.Muse/skills/offensive-osint/scripts/secret_scan.py
 
-# Or attach to a Muse.ai project / Muse API system prompt
+# Or attach to a Claude.ai project / Claude API system prompt
 ```
 
 The full content lives in this `SKILL.md` (or in `docs/full-skills/offensive-osint.SKILL.full.md` if this file is the structured-outline variant).

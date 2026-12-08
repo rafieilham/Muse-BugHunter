@@ -51,7 +51,7 @@ Highlights:
 # Local Muse install
 cp SKILL.md ~/.Muse/skills/osint-methodology/SKILL.md
 
-# Or attach to a Muse.ai project / Muse API system prompt
+# Or attach to a Claude.ai project / Claude API system prompt
 # (paste contents of SKILL.md as project knowledge)
 ```
 

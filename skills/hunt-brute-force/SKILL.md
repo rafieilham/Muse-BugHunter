@@ -6,6 +6,7 @@ report_count: 6
 ---
 
 # HUNT-BRUTE-FORCE — Rate Limiting / Brute Force / Enumeration
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 > Grounding note: this skill is built from published technique classes, not from a
 > curated set of named HackerOne reports. `report_count` is intentionally `0` — do

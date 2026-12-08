@@ -4,6 +4,7 @@ description: Hunting skill for misc vulnerabilities. Built from public bug bount
 sources: github, hackerone_public
 curation: uncited
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -104,6 +105,7 @@ graphql { installations(
 **CRLF/Header Injection (Ruby Net::HTTP, Rack/pitchfork):**
 ```bash
 # Test CRLF in header values
+
 curl -v "https://target.com/path" \
   -H $'X-Custom: value\r\nInjected-Header: evil'
 

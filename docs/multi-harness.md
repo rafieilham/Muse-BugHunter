@@ -5,6 +5,7 @@ description: Run the Muse-BugHunter skills on OpenCode, Codex, Hermes Agent, and
 ---
 
 # Multi-harness install
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](credits.md) for full attribution.
 
 The 85 skills are plain **Agent Skills** (`SKILL.md` = `name` + `description` frontmatter + Markdown). That format is an open standard, so the *knowledge* runs on more than Muse. This page shows how to install it on **OpenCode**, **OpenAI Codex CLI**, **Hermes Agent**, and **Google AntiGravity**.
 

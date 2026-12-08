@@ -4,6 +4,7 @@ description: "Write a submission-ready bug bounty report. Generates H1/Bugcrowd/
 ---
 
 # /report
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 Generate a submission-ready bug bounty report.
 

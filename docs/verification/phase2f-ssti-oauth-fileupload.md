@@ -1,4 +1,5 @@
 # Verification — Phase 2F: SSTI + OAuth + file upload
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Path B continues. Three more skill areas verified live against a custom Flask lab. Each exercises payloads quoted directly from the skill content.
 

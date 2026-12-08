@@ -1,4 +1,5 @@
 # hunt-mfa-bypass — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Patterns and verifiable public examples behind `hunt-mfa-bypass`. Operator-grade reference, not a complete enumeration. Cited examples here are widely-discussed historical classes, CVEs, and authoritative references any reader can search and verify; uncited patterns are general operator knowledge from public auth-flow disclosures, NIST 800-63B, and vendor MFA documentation.
 

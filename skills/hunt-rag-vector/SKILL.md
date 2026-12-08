@@ -4,6 +4,7 @@ description: "Hunt vector-store / embedding-layer weaknesses in RAG pipelines (O
 sources: owasp_genai_2025_2026, public_research
 report_count: 0
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## LLM08 — Vector & Embedding Weaknesses (RAG Pipeline Attacks)
 
@@ -72,6 +73,7 @@ manipulate — isolation may not hold at the layer that actually matters.
 
 ```bash
 # Direct, unauthenticated vector-DB probing
+
 curl -s http://$TARGET:8000/api/v1/heartbeat                     # Chroma — confirms reachability
 curl -s http://$TARGET:6333/collections                           # Qdrant — lists all collections, no auth check
 curl -s -X POST http://$TARGET:8080/v1/graphql \

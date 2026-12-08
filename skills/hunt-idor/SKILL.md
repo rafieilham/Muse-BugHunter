@@ -4,6 +4,7 @@ description: Hunting skill for idor vulnerabilities. Built from 39 cited public 
 sources: github, hackerone_public
 report_count: 39
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -128,6 +129,7 @@ state.currentUser.organizationId
 **Basic IDOR test with curl (swap cookie/token):**
 ```bash
 # Get User A's resource ID while authenticated as A
+
 curl -s -H "Cookie: session=USER_A_SESSION" \
   https://target.com/api/v1/invoices/12345
 

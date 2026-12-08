@@ -1,4 +1,5 @@
 # hunt-idor — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Patterns and verifiable public examples behind `hunt-idor`. Operator-grade reference, not a complete enumeration. Cited examples here are general, widely-discussed classes rather than specific report numbers because the IDOR space is dominated by hundreds of nearly-identical reports against many programs — the *pattern shape* is the operator value, not any single citation.
 

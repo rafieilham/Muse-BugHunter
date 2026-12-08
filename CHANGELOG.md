@@ -1,4 +1,5 @@
 # Changelog
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](docs/credits.md) for full attribution.
 
 All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
@@ -476,7 +477,7 @@ versioning is loosely [SemVer](https://semver.org/) at the bundle level.
 ## [1.x]
 
 - Initial public release: 51 skills + 16 slash commands, vendored foundation from
-  `shuvonsec/Muse-bug-bounty`, Burp MCP integration, recon pipeline.
+  `shuvonsec/claude-bug-bounty`, Burp MCP integration, recon pipeline.
 
 [Unreleased]: https://github.com/rafieilham/Muse-BugHunter/compare/v2.1...HEAD
 [2.1]: https://github.com/rafieilham/Muse-BugHunter/compare/v2.0...v2.1

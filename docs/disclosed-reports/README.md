@@ -1,4 +1,5 @@
 # Disclosed-report pattern libraries
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](credits.md) for full attribution.
 
 Each `hunt-<class>.md` here is the **cited grounding** behind the matching
 `skills/hunt-<class>/SKILL.md`. The SKILL.md holds the methodology an operator

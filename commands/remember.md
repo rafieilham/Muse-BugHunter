@@ -4,6 +4,7 @@ description: "Optional manual note on a target or the last confirmed finding. Ca
 ---
 
 # /remember
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 > **Capture is opt-in.** During an engine/autopilot run started with `--use-memory`,
 > every confirmed finding is written to the ledger

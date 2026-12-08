@@ -45,7 +45,9 @@ The shuvonsec/public-skills-builder generator tool was used as scaffolding to pr
 | `hunt-xxe` | 4 |
 | `hunt-graphql` | 3 |
 | `hunt-race-condition` | 3 |
-| **Total disclosed reports curated** | **574+** |
+| **Total disclosed reports curated (rows listed above)** | **565** |
+
+The headline figures used elsewhere in this repo — 681 distilled patterns drawn from 633 individually cited disclosed reports — count distilled patterns rather than raw report rows, so they are higher than this table's per-skill sum.
 
 Plus 12 additional `hunt-*` skills curated by topic without an explicit report-count tag: `hunt-saml`, `hunt-ato`, `hunt-mfa-bypass`, `hunt-http-smuggling`, `hunt-ssti`, `hunt-file-upload`, `hunt-api-misconfig`, `hunt-cloud-misconfig`, `hunt-llm-ai`, plus three engagement-derived (`hunt-aspnet`, `hunt-sharepoint`, `hunt-ntlm-info`), plus alternates (`hunt-cache-poison`, `hunt-race-condition`, `hunt-subdomain`), plus the meta-router `hunt-dispatch`.
 

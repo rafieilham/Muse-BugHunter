@@ -4,6 +4,7 @@ description: Hunting skill for xss vulnerabilities. Built from 29 cited public b
 sources: github, hackerone_public
 report_count: 29
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Autonomous Testing Priority
 
@@ -238,6 +239,7 @@ location.href = 'https://target.com/page#<script>alert(1)</script>'
 **Grep patterns for source review:**
 ```bash
 # Find dangerous sinks in JS
+
 grep -rn "innerHTML\|document\.write\|eval(\|setTimeout(\|location\.hash\|location\.search" --include="*.js"
 
 # Find unsafe Rails helpers

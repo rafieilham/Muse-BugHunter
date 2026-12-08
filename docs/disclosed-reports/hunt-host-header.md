@@ -1,4 +1,5 @@
 # Disclosed Reports — Host Header Injection
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 Pattern library built from public bug bounty reports. The **2 cited below** are clickable and content-verified; the rest of the patterns are operator knowledge from public disclosures. This skill's `report_count` was previously asserted without a backing corpus and is now reconciled to what is actually cited (2), per the convention in this directory's README. Host-header injection is thin in public H1 disclosures — most writeups land in web-cache-poisoning or reset-poisoning reports that class elsewhere — so the cited count is deliberately small.
 

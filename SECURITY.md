@@ -1,4 +1,5 @@
 # Security Policy
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](docs/credits.md) for full attribution.
 
 ## Scope and authorized-use posture
 

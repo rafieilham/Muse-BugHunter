@@ -4,6 +4,7 @@ description: VMware vSphere / vCenter Server external attack matrix — version 
 sources: vmware-security-advisories, public-cve-databases, redteam-knowledge, disclosed-cves, cisa-kev, mandiant-zdi-writeups
 report_count: 10
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use
 
@@ -27,6 +28,7 @@ Do NOT use for:
 TARGET="vcenter.target.com"
 
 # Build info endpoint (often public; revealing exact patch level)
+
 curl -sk "https://$TARGET/sdk/vimServiceVersions.xml"
 
 # UI build (visible in page source)

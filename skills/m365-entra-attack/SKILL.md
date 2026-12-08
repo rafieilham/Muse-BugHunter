@@ -4,6 +4,7 @@ description: Microsoft 365 / Entra ID red-team attack chain — current 2026 rea
 sources: authorized-engagement, microsoft-docs, AADInternals
 report_count: 1
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use this skill
 
@@ -25,6 +26,7 @@ DO NOT use for:
 
 ```bash
 # For each owned domain
+
 msftrecon -d client.example
 msftrecon -d clientltd.example
 msftrecon -d sister-brand-school.example

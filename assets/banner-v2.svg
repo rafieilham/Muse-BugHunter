@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 800" width="1920" height="800" role="img" aria-label="Claude-BugHunter - cross-harness Agent Skills for bug hunting and external red-team work">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 800" width="1920" height="800" role="img" aria-label="Muse-BugHunter - cross-harness Agent Skills for bug hunting and external red-team work">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#08080d"/>
@@ -40,8 +40,8 @@
 
   <!-- meta row -->
   <g class="mono" font-size="12" letter-spacing="2.2">
-    <text x="80" y="52" class="dim">CLAUDE-BUGHUNTER / MAIN / CROSS-HARNESS AGENT SKILLS</text>
-    <text x="1840" y="52" text-anchor="end" class="muted">github.com/elementalsouls/Claude-BugHunter</text>
+    <text x="80" y="52" class="dim">MUSE-BUGHUNTER / MAIN / CROSS-HARNESS AGENT SKILLS</text>
+    <text x="1840" y="52" text-anchor="end" class="muted">github.com/rafieilham/Muse-BugHunter</text>
   </g>
   <line x1="80" y1="72" x2="1840" y2="72" stroke="#1d1f2b"/>
 
@@ -72,7 +72,7 @@
 
   <!-- title lockup -->
   <g class="sans" font-weight="800">
-    <text x="290" y="262" font-size="116" letter-spacing="-2" class="white" textLength="380" lengthAdjust="spacingAndGlyphs">claude</text>
+    <text x="290" y="262" font-size="116" letter-spacing="-2" class="white" textLength="380" lengthAdjust="spacingAndGlyphs">muse</text>
     <text x="716" y="262" font-size="116" font-weight="300" class="dim">/</text>
     <text x="782" y="262" font-size="116" letter-spacing="-2" class="red" filter="url(#glow)" textLength="580" lengthAdjust="spacingAndGlyphs">bughunter</text>
   </g>
@@ -84,11 +84,11 @@
     <text x="660" y="336" class="white"><tspan class="red">+ </tspan>RED TEAM PIPELINE</text>
     <text x="1000" y="336" class="white"><tspan class="red">+ </tspan>CROSS-HARNESS AGENT SKILLS</text>
   </g>
-  <text x="290" y="384" class="mono muted" font-size="19" letter-spacing="0.2">85 Agent Skills for bug hunting and external red-team work - Claude Code, OpenCode, Codex CLI, Hermes Agent, and Google AntiGravity.</text>
+  <text x="290" y="384" class="mono muted" font-size="19" letter-spacing="0.2">85 Agent Skills for bug hunting and external red-team work - Meta Muse AI, OpenCode, Codex CLI, Hermes Agent, and Google AntiGravity.</text>
 
   <!-- spec card -->
   <g class="mono">
-    <rect x="1480" y="140" width="360" height="140" rx="6" fill="#0b0c12" stroke="#ff2d4f" stroke-width="1.4"/>
+    <rect x="1480" y="140" width="360" height="164" rx="6" fill="#0b0c12" stroke="#ff2d4f" stroke-width="1.4"/>
     <circle cx="1506" cy="168" r="5" fill="#ff2d4f"/>
     <text x="1522" y="173" font-size="13" font-weight="800" letter-spacing="2.5" class="red">MULTI-HARNESS</text>
     <line x1="1504" y1="190" x2="1816" y2="190" stroke="#2a2c3a"/>
@@ -98,6 +98,8 @@
     <text x="1816" y="239" text-anchor="end" font-size="12" class="white">Sachin Sharma</text>
     <text x="1504" y="263" font-size="11" letter-spacing="2" class="dim">UPDATED</text>
     <text x="1816" y="263" text-anchor="end" font-size="12" class="white">2026-06</text>
+    <text x="1504" y="287" font-size="11" letter-spacing="2" class="dim">ADAPTED BY</text>
+    <text x="1816" y="287" text-anchor="end" font-size="12" class="white">Muhammad Rafie Ilham</text>
   </g>
 
   <!-- what changed -->
@@ -107,7 +109,7 @@
     <g font-size="13">
       <text x="0" y="40" class="red" font-weight="800">&gt;</text>
       <text x="24" y="40" class="white" font-weight="800" letter-spacing="1.5">CROSS-HARNESS INSTALL</text>
-      <text x="24" y="60" class="muted">Claude Code + OpenCode + Codex + Hermes</text>
+      <text x="24" y="60" class="muted">Meta Muse AI + OpenCode + Codex + Hermes</text>
 
       <text x="600" y="40" class="red" font-weight="800">&gt;</text>
       <text x="624" y="40" class="white" font-weight="800" letter-spacing="1.5">CODEX-SAFE FRONTMATTER</text>
@@ -163,7 +165,7 @@
     <line x1="0" y1="34" x2="1760" y2="34" stroke="#202230"/>
     <text x="24" y="58" font-size="13" font-weight="800" class="red">&gt;</text>
     <text x="48" y="58" font-size="13" class="white">bash scripts/install.sh --all --burp-mcp</text>
-    <text x="462" y="58" font-size="12" class="dim"># 85 skills across Claude Code, OpenCode, Codex CLI, Hermes Agent, Google AntiGravity</text>
+    <text x="462" y="58" font-size="12" class="dim"># 85 skills across Meta Muse AI, OpenCode, Codex CLI, Hermes Agent, Google AntiGravity</text>
     <text x="1736" y="58" font-size="12" text-anchor="end" class="red" font-weight="800">SHIP WITH DISCIPLINE</text>
   </g>
 </svg>

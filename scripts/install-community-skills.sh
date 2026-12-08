@@ -8,7 +8,7 @@
 #
 # Use this script only when you want to pull the LATEST upstream content
 # (newer hunt-* patterns, updated VRT mappings, etc.) into your
-# ~/.Muse/. It clones shuvonsec/Muse-bug-bounty into
+# ~/.Muse/. It clones shuvonsec/claude-bug-bounty into
 # ~/security-research/community-skills/ and runs its installer.
 #
 # Note: this updates ~/.Muse/ but does NOT update the bundled snapshot
@@ -24,14 +24,14 @@ set -e
 COMMUNITY_DIR="$HOME/security-research/community-skills"
 mkdir -p "$COMMUNITY_DIR"
 
-# === shuvonsec/Muse-bug-bounty (foundation) ===
-if [ ! -d "$COMMUNITY_DIR/Muse-bug-bounty" ]; then
-  echo "Cloning shuvonsec/Muse-bug-bounty..."
-  git clone --depth=1 https://github.com/shuvonsec/Muse-bug-bounty.git \
-    "$COMMUNITY_DIR/Muse-bug-bounty"
+# === shuvonsec/claude-bug-bounty (foundation) ===
+if [ ! -d "$COMMUNITY_DIR/claude-bug-bounty" ]; then
+  echo "Cloning shuvonsec/claude-bug-bounty..."
+  git clone --depth=1 https://github.com/shuvonsec/claude-bug-bounty.git \
+    "$COMMUNITY_DIR/claude-bug-bounty"
 else
-  echo "shuvonsec/Muse-bug-bounty already cloned — pulling latest"
-  ( cd "$COMMUNITY_DIR/Muse-bug-bounty" && git pull --ff-only ) || true
+  echo "shuvonsec/claude-bug-bounty already cloned — pulling latest"
+  ( cd "$COMMUNITY_DIR/claude-bug-bounty" && git pull --ff-only ) || true
 fi
 
 # === Backup existing bug-bounty skill if it exists (avoid overwrite) ===
@@ -48,7 +48,7 @@ fi
 
 # === Run shuvonsec's installer (which copies skills + commands) ===
 echo "Running shuvonsec installer..."
-cd "$COMMUNITY_DIR/Muse-bug-bounty"
+cd "$COMMUNITY_DIR/claude-bug-bounty"
 chmod +x install.sh
 
 # Pipe "n" to skip the optional interactive Burp MCP setup prompt

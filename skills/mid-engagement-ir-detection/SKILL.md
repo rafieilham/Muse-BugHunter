@@ -4,6 +4,7 @@ description: Methodology for detecting client SOC patches, attacker activity, an
 sources: authorized-engagement
 report_count: 1
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use this skill
 
@@ -41,6 +42,7 @@ Anti-pattern: treating reproduction failure as evidence the original signal was 
 
 ```python
 # Capture pre-test fingerprint of the target
+
 fingerprint = {
     "ts_pre": time.time(),
     "ip_seen": "<operator-src-ip>",

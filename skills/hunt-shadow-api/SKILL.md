@@ -4,6 +4,7 @@ description: "Hunt shadow / zombie / undocumented API surface (OWASP API9 Improp
 sources: owasp_api_top10_2023, portswigger_research, public_research
 report_count: 0
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## OWASP API9 — Improper Inventory Management (Shadow / Zombie APIs)
 
@@ -32,6 +33,7 @@ straight to `hunt-api-misconfig` for direct exploitation of the one surface that
 
 ```bash
 # Path-based versioning
+
 for v in v1 v2 v3 v4 beta alpha internal legacy old 2022-01-01 2023-01-01 2024-01-01; do
   curl -s -o /dev/null -w "%{http_code} /api/$v/\n" "https://$TARGET/api/$v/"
 done

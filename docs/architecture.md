@@ -1,4 +1,5 @@
 # Architecture
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](credits.md) for full attribution.
 
 The Muse-BugHunter bundle maps to a 6-phase workflow that supports both bug hunting and external red-team engagements. Each phase has a focused set of skills; skills compose left-to-right as you move through the workflow, but you can jump in at any phase mid-engagement.
 
@@ -8,7 +9,7 @@ The Muse-BugHunter bundle maps to a 6-phase workflow that supports both bug hunt
 
 ![architecture overview](assets/architecture-overview.svg)
 
-The "Source" column in the per-phase tables below tags each skill: **`original`** = author's work in this repo, `community` = community-contributed (v3), `vendored` = from [shuvonsec/Muse-bug-bounty](https://github.com/shuvonsec/Muse-bug-bounty) (MIT). Of 85 skills: 57 original, 20 community (v3), 8 vendored.
+The "Source" column in the per-phase tables below tags each skill: **`original`** = author's work in this repo, `community` = community-contributed (v3), `vendored` = from [shuvonsec/claude-bug-bounty](https://github.com/shuvonsec/claude-bug-bounty) (MIT). Of 85 skills: 57 original, 20 community (v3), 8 vendored.
 
 ## Alternate view — 3-layer capability stack
 
@@ -99,7 +100,7 @@ hunt-html-injection   (6)               hunt-fintech-graphql
 
 Plus alternates: `hunt-cache-poison`, `hunt-race-condition`, `hunt-subdomain`. Plus the meta-router `hunt-dispatch` (used internally by the `/hunt` slash command — not user-invoked).
 
-**Total disclosed reports curated**: 681 — 633 now individually cited & auditable across 48 pattern-library files (plus enterprise CVE catalogues that aren't measured in H1-report counts)
+**Total distilled patterns**: 681 — 633 unique disclosed reports now individually cited & auditable across 48 pattern-library files (plus enterprise CVE catalogues that aren't measured in H1-report counts)
 
 **How auto-triggering works**: just describe what you're testing — e.g., *"I see a `?url=` parameter on this endpoint"* — and Muse loads only `hunt-ssrf`. You don't invoke them by name.
 
@@ -253,4 +254,4 @@ Tools the skills call into during the workflow.
 - [USAGE.md](https://github.com/rafieilham/Muse-BugHunter/blob/main/USAGE.md) — full usage walkthrough with worked example
 - [INSTALL.md](https://github.com/rafieilham/Muse-BugHunter/blob/main/INSTALL.md) — step-by-step setup
 - [docs/credits.md](credits.md) — full attribution to upstream sources
-- [shuvonsec/Muse-bug-bounty](https://github.com/shuvonsec/Muse-bug-bounty) — vendored foundation
+- [shuvonsec/claude-bug-bounty](https://github.com/shuvonsec/claude-bug-bounty) — vendored foundation

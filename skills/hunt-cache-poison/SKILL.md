@@ -4,6 +4,7 @@ description: Hunting skill for cache poison vulnerabilities. Built from 8 cited 
 sources: github, hackerone_public, portswigger_research, omergil_research, youstin_research
 report_count: 8
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -130,6 +131,7 @@ X-HTTP-Method-Override
 **Confirm caching behavior:**
 ```bash
 # Send twice, compare Age header
+
 curl -s -I "https://target.com/page" | grep -i "age\|x-cache\|cf-cache"
 curl -s -I "https://target.com/page" | grep -i "age\|x-cache\|cf-cache"
 ```

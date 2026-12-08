@@ -1,4 +1,5 @@
 # Verification — Phase 2G: SAML signature stripping + MFA brute + XXE
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Path B continues. Three more skill areas verified live. One PASS, one PASS-with-evidence, one **honest negative result** (lxml 6.x is hardened against the classic XXE payload) that produced its own skill-content update.
 

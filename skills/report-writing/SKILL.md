@@ -5,6 +5,7 @@ sources: community, operator_experience
 ---
 
 # REPORT WRITING
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 Impact-first. Human tone. No theoretical language. Triagers are people.
 

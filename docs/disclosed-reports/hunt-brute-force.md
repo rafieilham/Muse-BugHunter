@@ -1,4 +1,5 @@
 # Disclosed Reports — Brute Force / Rate Limiting / Enumeration
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 Pattern library built from 33 public bug bounty reports.
 

@@ -4,6 +4,7 @@ description: Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Editi
 sources: github, authorized-engagement
 report_count: 5
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -283,6 +284,7 @@ Response codes:
 **ToolShell precondition reproduction:**
 ```bash
 # Step 1: anon GET ToolPane.aspx
+
 TP=$(curl -sk "https://target.example/_layouts/15/ToolPane.aspx?DisplayMode=Edit")
 echo "$TP" | grep -oE '__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="[^"]*"'
 # If value="" → precondition

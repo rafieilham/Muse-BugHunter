@@ -4,6 +4,7 @@ description: Hunting skill for subdomain takeover vulnerabilities. Includes mode
 sources: github, hackerone_public, binarysecurity_research, can-i-take-over-xyz_research
 report_count: 9
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -104,6 +105,7 @@ Subdomain takeover is high-value because it allows an attacker to serve content 
 **Bulk CNAME extraction and NXDOMAIN detection:**
 ```bash
 # Extract CNAMEs and check if target resolves
+
 while read sub; do
   cname=$(dig +short CNAME "$sub" | head -1)
   if [ -n "$cname" ]; then

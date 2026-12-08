@@ -4,6 +4,7 @@ description: "Hunt CAPTCHA Bypass — 6 distinct patterns: (1) CAPTCHA field sim
 sources: public_research, operator_experience
 report_count: 6
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Autonomous Testing Priority
 

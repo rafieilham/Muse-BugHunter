@@ -4,6 +4,7 @@ description: Hunting skill for graphql vulnerabilities. Built from 26 cited publ
 sources: hackerone_public, github, gitlab_security
 report_count: 26
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -167,6 +168,7 @@ A single GraphQL request aliases the same mutation with different OTP codes. Com
 **RC desync test pattern (pseudo-sequence):**
 ```bash
 # Step 1: Grant access via REST
+
 curl -X PUT https://api.target.com/repos/ORG/REPO/teams/TEAM \
   -H "Authorization: token ADMIN_TOKEN" \
   -d '{"permission":"admin"}'

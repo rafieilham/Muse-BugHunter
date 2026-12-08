@@ -4,6 +4,7 @@ description: End-to-end Android APK red-team pipeline — automated APK acquisit
 sources: authorized-engagement
 report_count: 1
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## When to use this skill
 
@@ -26,6 +27,7 @@ DO NOT use for:
 ### Play Store developer-page scrape
 ```bash
 # Find developer page from the target's brand name
+
 curl -sk -A "Mozilla/5.0" "https://play.google.com/store/apps/developer?id=<Brand+Name>" -o /tmp/dev.html
 
 # Extract package IDs

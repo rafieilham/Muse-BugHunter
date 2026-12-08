@@ -4,6 +4,7 @@ description: "Run autonomous hunt loop on a target — scope check → recon →
 ---
 
 # /autopilot
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 Autonomous hunt loop with deterministic scope safety and configurable checkpoints.
 

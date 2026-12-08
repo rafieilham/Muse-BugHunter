@@ -1,10 +1,10 @@
 # Muse-BugHunter
 
-Adaptasi tingkat produksi dari repositori 85-skill **Muse-BugHunter** yang dirancang ulang khusus untuk **Meta Muse AI (`muse.ai`)**, **Chrome Extension**, dan **Open Suite (Java Swing)** — 100% Python Standard Library (tanpa dependensi eksternal wajib), lengkap dengan *code-enforced guardrails*.
+Adaptasi tingkat produksi dari repositori 85-skill **Claude-BugHunter** yang dirancang ulang khusus untuk **Meta Muse AI (`muse.ai`)**, **Chrome Extension**, dan **Open Suite (Java Swing)** — 100% Python Standard Library (tanpa dependensi eksternal wajib), lengkap dengan *code-enforced guardrails*.
 
 ## Apa yang Berubah dari Muse-BugHunter?
 
-| Komponen | Sebelumnya (Muse) | Sekarang (Muse-BugHunter) |
+| Komponen | Sebelumnya (Claude) | Sekarang (Muse-BugHunter) |
 | :--- | :--- | :--- |
 | Manifest Plugin | `.Muse-plugin/` | `.muse-plugin/plugin.json`, `.muse-plugin/marketplace.json`, dan `mcp_config.json` |
 | Jembatan Agen | CLI `Muse -p` saja | **Dual-Transport MCP Server & REST Bridge** (`mcp/muse_bughunter/server.py`, `stdio` + `http://127.0.0.1:8765/mcp`) |
@@ -64,4 +64,4 @@ python3 scripts/lint_skills.py
 ```
 
 ## Lisensi & Atribusi
-Berbasis karya upstream **Muse-BugHunter** oleh Sachin Sharma (MIT License — lihat `LICENSE`, `LICENSE-CONTENT`, dan `NOTICE`). Gunakan hanya pada aset yang memiliki otorisasi tertulis atau berada dalam cakupan resmi program bug bounty.
+Berbasis karya upstream **Claude-BugHunter** ([elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)) oleh Sachin Sharma (MIT License — lihat `LICENSE`, `LICENSE-CONTENT`, dan `NOTICE`). Gunakan hanya pada aset yang memiliki otorisasi tertulis atau berada dalam cakupan resmi program bug bounty.

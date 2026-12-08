@@ -1,4 +1,5 @@
 # hunt-aspnet — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Cited public examples behind `hunt-aspnet`. The **5 cited below** are clickable, content-verified HackerOne disclosures; the methodology an operator runs lives in `skills/hunt-aspnet/SKILL.md`. This skill previously asserted `report_count: 1` with no backing corpus in this directory; it is now reconciled to what is actually cited (5), per the convention in this directory's README.
 

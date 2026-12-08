@@ -4,6 +4,7 @@ description: Hunting skill for ssrf vulnerabilities. Built from 34 cited public 
 sources: github, hackerone_public, portswigger_research, binarysecurity_research
 report_count: 34
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -94,6 +95,7 @@ upstream response body is returned to you.** These are different findings:
 
 ```bash
 # one request settles it: fetch something with a known, recognisable body
+
 -d '{"url":"https://example.com/"}'
 # {"statusCode":200,"data":"<!doctype html>...<title>Example Domain</title>..."}
 #                          ^ body returned = full-read, not blind

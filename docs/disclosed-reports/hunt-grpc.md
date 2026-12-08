@@ -1,4 +1,5 @@
 # hunt-grpc — Pattern Library
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 > Cited public examples behind `hunt-grpc`. The **1 cited below** are clickable, content-verified HackerOne disclosures; the methodology an operator runs lives in `skills/hunt-grpc/SKILL.md`. This skill previously asserted `report_count: 6` with no backing corpus in this directory; it is now reconciled to what is actually cited (1), per the convention in this directory's README.
 

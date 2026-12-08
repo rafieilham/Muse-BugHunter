@@ -4,6 +4,7 @@ description: "Hunt NTLM/Negotiate information disclosure on internet-reachable I
 sources: github, authorized-engagement
 curation: uncited
 ---
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../docs/credits.md) for full attribution.
 
 ## Crown Jewel Targets
 
@@ -107,6 +108,7 @@ WWW-Authenticate: Negotiate, NTLM
 **Generic NTLM Type-1 anonymous probe (curl + raw socket fallback):**
 ```bash
 # Most one-shot curl runs DON'T return Type-2 because the connection closes.
+
 # Use this as a quick probe to confirm NTLM is offered:
 curl -sk -I -H "Authorization: NTLM TlRMTVNTUAABAAAAB4IIogAAAAAAAAAAAAAAAAAAAAAGAbEdAAAADw==" \
   "https://target.example/_api/web/CurrentUser" 2>&1 | grep -i "WWW-Authenticate"

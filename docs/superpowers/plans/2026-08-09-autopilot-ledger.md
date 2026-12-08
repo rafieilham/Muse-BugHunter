@@ -1,4 +1,5 @@
 # Autopilot Ledger Implementation Plan
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../../credits.md) for full attribution.
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -730,7 +731,7 @@ git commit -m "docs(commands): rewrite memory commands to the autopilot ledger"
 - [ ] **Step 1: Trim the vendored-commands claim in `docs/credits.md`**
 
 `docs/credits.md` currently lists `/remember`, `/memory-gc`, `/pickup` among "Vendored slash
-commands | shuvonsec/Muse-bug-bounty (MIT)". Those three now describe an **original**
+commands | shuvonsec/claude-bug-bounty (MIT)". Those three now describe an **original**
 ledger backend, not the vendored interface. Edit the credits so they are no longer listed as
 vendored: move `/remember`, `/memory-gc`, `/pickup` out of the vendored list, and add one line
 under the author's original work, e.g.:

@@ -4,6 +4,7 @@ description: "Inspect or rotate the autopilot ledger JSONL files (findings.jsonl
 ---
 
 # /memory-gc
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../docs/credits.md) for full attribution.
 
 Garbage-collect the autopilot ledger (`~/.Muse/bughunter/memory/`). Reports current sizes, rotates oversized files past a configurable cap, or purges old backups.
 

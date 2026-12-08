@@ -1,4 +1,5 @@
 # Disclosed Reports — LDAP Injection & XPath Injection
+> **Adaptation note:** this file ships in the Muse-BugHunter community adaptation of the upstream Claude-BugHunter bundle by Sachin Sharma — see [docs/credits.md](../credits.md) for full attribution.
 
 Pattern library built from 8 public bug bounty reports.
 
