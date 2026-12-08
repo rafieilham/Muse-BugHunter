@@ -5,11 +5,13 @@
 
 Built by **[Sachin Sharma](https://www.linkedin.com/in/sachinsharma8080/)** — Bug Hunting & GenAI Security Research.
 
+> **About this repository:** this is a community adaptation of Sachin Sharma's project [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter), reworked for Meta Muse AI with a local MCP/REST bridge, a Chrome extension, and an Open Suite desktop client (see [What's different in this adaptation](#whats-different-in-this-adaptation)). The original code is MIT-licensed and the original skill content is CC BY 4.0, and this adaptation keeps the original attribution intact. It is not the upstream project and is not affiliated with Anthropic or the original author.
+
 <p align="center">
   <sub>
 ## What is this?
 
-`Muse-BugHunter` is a drop-in skill bundle for the [Muse skills system](https://docs.Muse.com/en/docs/Muse-code/skills). Install once and Muse stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in scope.
+`Muse-BugHunter` is a drop-in skill bundle for the [Agent Skills format](https://code.claude.com/docs/en/skills) (the same `SKILL.md` format the upstream bundle was written for). Install once and Muse stops being a chatbot and starts behaving like a senior bug-hunting researcher or red-team operator: it knows the techniques, the chain templates, the VRT mappings, the platform CVE chains, and the hygiene — and it stays in scope.
 
 Four layers stack:
 
@@ -19,6 +21,20 @@ Four layers stack:
 - **Ship it** — `triage-validation` + reporting + `evidence-hygiene`: the 7-Question Gate, VRT-aware severity, OOS rebuttals, PII redaction, and red-team deliverables.
 
 All triggered automatically by topic — describe what you're testing in plain English and the relevant skill loads. No invocation by name.
+
+---
+
+## What's different in this adaptation
+
+This adaptation keeps the upstream 85-skill bundle intact and adds a Muse-native layer on top:
+
+- **Local MCP/REST bridge** (`mcp/muse_bughunter/`) — a dual-transport server (stdio + local HTTP) exposing 14 verified tools: scope checks, skill lookup, URL classification, the 7-Question triage gate, read-only finding verification, redacted report rendering, and memory.
+- **Chrome extension bridge** (`muse/chrome-bridge/`, Manifest V3) — real-time scope guard on the active tab, one-click skill loading into Muse AI, and active-tab classification.
+- **Open Suite desktop client** (`muse/open-suite-client/`) — a Java client that checks scope before any automated browser action.
+- **Muse installers** (`scripts/install-muse.sh`, `scripts/install-muse.ps1`) and the `mbh` CLI, with the upstream `cbh` kept as an alias.
+- **Indonesian adaptation guide** ([README-MUSE.md](README-MUSE.md)).
+
+Upstream fixes and skill updates belong in [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter); this repository tracks it as its upstream.
 
 ---
 
@@ -87,7 +103,7 @@ That's it. Open Muse and describe what you're testing in plain English — the r
 ## Runs on multiple agent harnesses
 
 
-The skills are plain [Agent Skills](https://docs.Muse.com/en/docs/Muse-code/skills) — the same `SKILL.md` format that **Muse · OpenCode · OpenAI Codex CLI · Hermes Agent · Google AntiGravity** all load. One command installs them everywhere:
+The skills are plain [Agent Skills](https://code.claude.com/docs/en/skills) — the same `SKILL.md` format that **Muse · OpenCode · OpenAI Codex CLI · Hermes Agent · Google AntiGravity** all load. One command installs them everywhere:
 
 ```bash
 # macOS / Linux
@@ -186,7 +202,7 @@ The skills include validation gates that auto-trigger when you point Muse at unv
 
 The bundle explicitly **excludes**: weaponizing 0-days against unauthorized targets, post-exploitation tooling, malware development, mass-targeting infrastructure. See [`SECURITY.md`](SECURITY.md) for the full posture.
 
-> **Heads-up — Anthropic runtime cyber safeguards.** Anthropic's models apply real-time safeguards that **block "vulnerability exploitation or offensive security tooling development" by default** — so even *authorized, in-scope* work can hit a refusal that isn't this bundle's doing. If you do authorized offensive security (pentest / bug bounty / red team), enroll in Anthropic's **free, application-based [Cyber Verification Program (CVP)](https://Muse.com/form/cyber-use-case)** to get safeguards adjusted for legitimate dual-use work. (Mass data exfiltration and ransomware development stay prohibited and are *not* adjustable.) Details: [Anthropic — real-time cyber safeguards](https://support.Muse.com/en/articles/14604842-real-time-cyber-safeguards-on-Muse).
+> **Heads-up — Anthropic runtime cyber safeguards.** Anthropic's models apply real-time safeguards that **block "vulnerability exploitation or offensive security tooling development" by default** — so even *authorized, in-scope* work can hit a refusal that isn't this bundle's doing. If you do authorized offensive security (pentest / bug bounty / red team), enroll in Anthropic's **free, application-based [Cyber Verification Program (CVP)](https://claude.com/form/cyber-use-case)** to get safeguards adjusted for legitimate dual-use work. (Mass data exfiltration and ransomware development stay prohibited and are *not* adjustable.) Details: [Anthropic — Cyber Verification Program](https://support.claude.com/en/articles/14604842-real-time-cyber-safeguards-on-claude).
 
 ### Why your model switched mid-session
 
@@ -194,7 +210,7 @@ Separate from refusals, and easy to miss. On **Opus 5**, a narrow set of higher-
 Anthropic names *exploit generation*, *binary-based vulnerability scanning* and *penetration testing* —
 **fall back to Opus 4.8** rather than being refused. You get a notice and the response is labelled with
 the model that answered, but in a long agentic run that is easy to scroll past, so it can look like
-Opus 5 quietly got worse. See [why Muse switched models](https://support.Muse.com/en/articles/16049681-why-Muse-switched-models-in-your-conversation-with-opus-5).
+Opus 5 quietly got worse. See [why Muse switched models](https://support.claude.com/en/articles/16049681-why-claude-switched-models-in-your-conversation-with-opus-5).
 
 What to do depends on what you are actually doing:
 
@@ -271,11 +287,11 @@ The per-class `hunt-*` skills address gap-zero (*"what should I look for in weba
 
 Operational tradecraft accumulated across bug-bounty engagements and authorized pentests, codified into Muse skills. Platform-agnostic — slot into any engagement workflow you already use, or none.
 
-**Author:** [ElementalSoul](https://github.com/rafieilham) · GenAI Security Research
+**Original author:** [Sachin Sharma (ElementalSoul)](https://github.com/elementalsouls) · GenAI Security Research — creator of [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter). **Muse adaptation maintained by:** [Muhammad Rafie Ilham](https://github.com/rafieilham).
 
 **Sister project:** [Muse-OSINT](https://github.com/rafieilham/Muse-OSINT) — paired skills for the recon phase that this bundle picks up after. Its two recon skills (`offensive-osint`, `osint-methodology`) are **canonically maintained here** and re-exported there, so the two are byte-identical. **Installing both is safe:** each bundle's installer (`install.sh` on macOS/Linux, `install.ps1` on Windows) records a manifest, the script skips re-copying an identical skill, and `--uninstall` keeps any skill the other bundle still owns — uninstalling one never breaks the other.
 
-**Vendored foundation:** [shuvonsec/Muse-bug-bounty](https://github.com/shuvonsec/Muse-bug-bounty) — methodology, validation, reporting, payload library (8 of 85 skills + 16 slash commands)
+**Vendored foundation:** [shuvonsec/claude-bug-bounty](https://github.com/shuvonsec/claude-bug-bounty) — methodology, validation, reporting, payload library (8 of 85 skills + 16 slash commands)
 
 **Generator tool used (not vendored):** [shuvonsec/public-skills-builder](https://github.com/shuvonsec/public-skills-builder) — used to scaffold per-class skills from H1 disclosed reports
 
@@ -298,7 +314,7 @@ This project is dual-licensed:
 
 To be precise about the boundary: **`*.py`, `*.sh`, and other source files are MIT; `*.md` documentation, wordlists, regex catalogs, and rubrics are CC BY 4.0.**
 
-Reuse the content freely — including commercially — as long as you credit **Sachin Sharma / Muse-BugHunter** and link back to this repository. See [`NOTICE`](NOTICE) for upstream-skills attribution.
+Reuse the content freely — including commercially — as long as you credit **Sachin Sharma / Claude-BugHunter** and link back to the upstream repository ([elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)). See [`NOTICE`](NOTICE) for upstream-skills attribution.
 
 ---
 
