@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Muse-BugHunter Guardrail Bridge",
+  "version": "2.1.0",
+  "description": "Real-time fail-closed scope guard, 85-skill loader for muse.ai, and local bridge connector for Muse-BugHunter.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1:8765/*",
+    "http://localhost:8765/*",
+    "https://muse.ai/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Muse-BugHunter Bridge"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "muse-bughunter-catalog",
+  "metadata": {
+    "description": "Offensive-security & bug-bounty skill bundle ported natively for Meta Muse AI.",
+    "version": "2.1.0-muse.1"
+  },
+  "plugins": [
+    {
+      "name": "muse-bughunter",
+      "source": "./",
+      "description": "85-skill bug-hunting & external red-team bundle ported for Meta Muse AI, Chrome Extension, and Open Suite \u2014 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains, deterministic fail-closed scope gate, 7-Question triage, read-only verifier, HackerOne MCP, and Dual-Transport Muse MCP Bridge (stdio + Streamable HTTP/REST).",
+      "version": "2.1.0-muse.1",
+      "category": "security",
+      "tags": [
+        "muse-ai",
+        "security",
+        "bug-bounty",
+        "red-team",
+        "pentest",
+        "recon",
+        "osint",
+        "hunt",
+        "mcp",
+        "open-suite"
+      ]
+    }
+  ]
+}

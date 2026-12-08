@@ -1,0 +1,61 @@
+{
+  "name": "muse-bughunter",
+  "description": "85-skill bug-hunting & external red-team bundle ported for Meta Muse AI, Chrome Extension, and Open Suite \u2014 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains, deterministic fail-closed scope gate, 7-Question triage, read-only verifier, HackerOne MCP, and Dual-Transport Muse MCP Bridge (stdio + Streamable HTTP/REST).",
+  "version": "2.1.0-muse.1",
+  "upstream": {
+    "name": "Muse-BugHunter",
+    "author": "Sachin Sharma",
+    "repository": "https://github.com/rafieilham/Muse-BugHunter"
+  },
+  "license": "MIT",
+  "connector": {
+    "name": "muse-bughunter",
+    "transport": "streamable-http",
+    "default_url": "http://127.0.0.1:8765/mcp",
+    "health_url": "http://127.0.0.1:8765/health",
+    "auth": "bearer-optional",
+    "token_env": "MUSE_BRIDGE_TOKEN"
+  },
+  "userConfig": {
+    "muse_bridge_token": {
+      "type": "string",
+      "title": "Muse Bridge Bearer Token (optional for loopback, required for remote)",
+      "description": "Shared secret token protecting the local Muse-BugHunter HTTP/MCP bridge.",
+      "sensitive": true,
+      "required": false
+    },
+    "hackerone_api_username": {
+      "type": "string",
+      "title": "HackerOne API username (optional)",
+      "description": "Lets the HackerOne MCP read your private programs and your own reports.",
+      "required": false
+    },
+    "hackerone_api_token": {
+      "type": "string",
+      "title": "HackerOne API token (optional)",
+      "description": "HackerOne Settings > API Token. Leave blank if you only use public programs.",
+      "sensitive": true,
+      "required": false
+    }
+  },
+  "mcpServers": {
+    "muse-bughunter": {
+      "command": "python3",
+      "args": [
+        "${MUSE_PLUGIN_ROOT}/mcp/muse_bughunter/server.py",
+        "--transport",
+        "stdio"
+      ]
+    },
+    "hackerone": {
+      "command": "python3",
+      "args": [
+        "${MUSE_PLUGIN_ROOT}/mcp/hackerone/server.py"
+      ],
+      "env": {
+        "HACKERONE_API_USERNAME": "${user_config.hackerone_api_username}",
+        "HACKERONE_API_TOKEN": "${user_config.hackerone_api_token}"
+      }
+    }
+  }
+}

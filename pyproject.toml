@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "muse-bughunter"
+version = "2.1.0"
+description = "Muse-BugHunter — 85-skill bug-bounty & red-team bundle + Dual-Transport MCP Bridge for Meta Muse AI"
+readme = "README-MUSE.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sachin Sharma (upstream Muse-BugHunter)" }]
+keywords = ["security", "bug-bounty", "recon", "muse-ai", "mcp", "pentest"]
+dependencies = []
+
+[project.optional-dependencies]
+# `requests` is optional — mbh/cbh and the Muse MCP server fall back to stdlib urllib when absent.
+http = ["requests"]
+
+[project.scripts]
+mbh = "cbh.cli:main"
+cbh = "cbh.cli:main"
+muse-bughunter-mcp = "mcp.muse_bughunter.server:main"
+
+[tool.setuptools]
+packages = ["cbh", "mcp", "mcp.muse_bughunter", "mcp.hackerone"]
+
+[tool.setuptools.package-data]
+cbh = ["data/*.json"]
