@@ -2,6 +2,8 @@
 
 Claude-BugHunter is **the author's bug-hunting stack**, with a vendored foundation layer from upstream community work. Full attribution below.
 
+> **Derivative notice:** the repository you are reading (`rafieilham/Muse-BugHunter`) is a community adaptation of the upstream project [`elementalsouls/Claude-BugHunter`](https://github.com/elementalsouls/Claude-BugHunter) by Sachin Sharma. The 85-skill bundle, the engagement engine, and the docs below are upstream work (MIT for code, CC BY 4.0 for content), kept here with attribution. This adaptation adds: the local MCP/REST bridge (`mcp/muse_bughunter/`), the Chrome extension bridge (`muse/chrome-bridge/`), the Open Suite desktop client (`muse/open-suite-client/`), the Muse installers and `mbh` CLI, and the Muse rebrand of install paths and docs. Upstream fixes belong in the upstream repository.
+
 ---
 
 ## What this repo redistributes
