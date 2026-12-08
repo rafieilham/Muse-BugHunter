@@ -1,13 +1,24 @@
 ADDITIONAL NOTES
 
-This repository is dual-licensed: code under the MIT License (see LICENSE),
-and documentation/skill content under CC BY 4.0 (see LICENSE-CONTENT).
+This repository is a community adaptation (derivative) of
+elementalsouls/Claude-BugHunter by Sachin Sharma
+(https://github.com/elementalsouls/Claude-BugHunter), reworked for
+Meta Muse AI. The upstream project is dual-licensed: code under the MIT
+License (see LICENSE), and documentation/skill content under CC BY 4.0
+(see LICENSE-CONTENT). This adaptation keeps the original attribution
+intact; see docs/credits.md.
 
 It contains:
-1. Original work by the copyright holder, licensed under MIT.
-2. References and recipes for installing upstream community skills, which
-   retain their original licenses (typically MIT). See docs/credits.md for
-   attribution.
+1. Original work by the upstream copyright holder (Sachin Sharma /
+   ElementalSoul), licensed under MIT (code) and CC BY 4.0 (content).
+2. Adaptation work by the maintainer of this repository (Muhammad Rafie
+   Ilham): the local MCP/REST bridge (mcp/muse_bughunter/), the Chrome
+   extension bridge (muse/chrome-bridge/), the Open Suite desktop
+   client (muse/open-suite-client/), the Muse installers, and the
+   Muse rebrand of docs and install paths.
+3. Vendored foundation skills and slash commands from
+   shuvonsec/claude-bug-bounty (MIT), which retain their original
+   license. See docs/credits.md for the full attribution breakdown.
 
-The repository does NOT redistribute upstream community skills directly —
-users install them from their original sources via the bootstrap script.
+The upstream project and this adaptation are separate repositories;
+this adaptation is not affiliated with Anthropic or the upstream author.
